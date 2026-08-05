@@ -1,6 +1,3 @@
-cd ~/Desktop/whole-body-longitudinal-ct-melanoma-response-phenotyping
-
-cat > README.md <<'EOF'
 # Whole-body longitudinal CT response phenotyping in metastatic melanoma
 
 This repository contains reproducible analysis code, lightweight derived outputs, and manuscript figure assets for the study:
