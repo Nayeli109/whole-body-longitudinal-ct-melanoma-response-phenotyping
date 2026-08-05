@@ -1,0 +1,15 @@
+{
+  "recist_measurements_candidates": [
+    "<PROJECT_ROOT>/data/external/HCUCH_RECIST/extracted/final-formatted/recist_measurements.csv"
+  ],
+  "patients_csv_candidates": [
+    "<PROJECT_ROOT>/data/external/HCUCH_RECIST/extracted/final-formatted/metadata/patients.csv"
+  ],
+  "series_json_candidates": [
+    "<PROJECT_ROOT>/data/external/HCUCH_RECIST/extracted/final-formatted/metadata/series.json"
+  ],
+  "n_nii_files": 116,
+  "n_mask_like_files": 58,
+  "n_image_like_files": 58,
+  "n_label_jsons": 58
+}

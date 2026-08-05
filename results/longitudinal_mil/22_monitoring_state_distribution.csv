@@ -1,0 +1,7 @@
+monitoring_state,n,percent
+mixed_regression_state,117,39.261744966442954
+incident_new_lesion_state,56,18.79194630872483
+matched_burden_regression_state,53,17.78523489932886
+matched_burden_progression_state,45,15.100671140939598
+stable_burden_state,15,5.033557046979865
+mixed_stable_state,12,4.026845637583893

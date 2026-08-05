@@ -1,0 +1,54 @@
+====================================================================================================
+Longitudinal response matrix construction
+====================================================================================================
+Metadata source: <PROJECT_ROOT>/results/audit/all_lesion_metadata_combined.csv
+Rows before clean filtering: 4638
+Rows after clean filtering: 4439
+Patients: 298
+
+Topology counts:
+topology_class
+UNCHANGED         2499
+DISAPPEARING      1247
+NEWLYAPPEARING     527
+MERGING            166
+
+Response phenotype counts:
+response_phenotype
+resolved_disappearing                     1247
+persistent_decreasing_gt30pct             1188
+persistent_increasing_gt20pct              906
+new_lesion                                 527
+persistent_stable_minus30_to_plus20pct     405
+merging                                    166
+
+Organ-level summary, top organs:
+       lesion_type  n_lesions  n_patients  median_volume_bl  median_volume_fu  median_delta_log_volume  mean_delta_log_volume  median_relative_volume_change  DISAPPEARING  MERGING  NEWLYAPPEARING  UNCHANGED  frac_disappearing  frac_unchanged  frac_merging  frac_newlyappearing
+              Lung       1465         172         99.111786         42.915344                -1.222493              -1.317201                      -0.806160           527        7             138        793           0.359727        0.541297      0.004778             0.094198
+        Lymph node        951         170       1266.819296        829.773251                -0.509404              -0.507277                      -0.434448           124       83              51        693           0.130389        0.728707      0.087277             0.053628
+Soft tissue / Skin        885         119        204.047470        172.792110                -0.070654              -0.292844                      -0.747373           297       57             160        371           0.335593        0.419209      0.064407             0.180791
+             Liver        655          94        246.047974        283.781330                -0.047916               0.189745                      -0.561837           141       10             160        344           0.215267        0.525191      0.015267             0.244275
+            Others        193          68       1140.367279        145.690430                -2.576327              -2.861718                      -0.941367            80        3               9        101           0.414508        0.523316      0.015544             0.046632
+          Skeleton        105          38        819.212646        884.056091                -0.103622               0.141117                      -0.114977             4        0               6         95           0.038095        0.904762      0.000000             0.057143
+           unclear         81          29        285.396215         23.994873                -1.794636              -2.215247                      -0.835291            40        6               0         35           0.493827        0.432099      0.074074             0.000000
+            Spleen         53          14        202.632827          0.000000                -3.845378              -2.926259                      -1.000000            29        0               0         24           0.547170        0.452830      0.000000             0.000000
+          Adrenals         41          29       8332.233948       8039.062500                -0.222284              -0.516100                      -0.350509             5        0               3         33           0.121951        0.804878      0.000000             0.073171
+            Kidney          6           2       9612.990143       2156.400055                -1.243687              -1.277886                      -0.711629             0        0               0          6           0.000000        1.000000      0.000000             0.000000
+             Heart          2           2       4027.460011       7578.681152                 0.662978               0.662978                       0.942806             0        0               0          2           0.000000        1.000000      0.000000             0.000000
+               CNS          2           1        670.986500        620.191000                -0.064066              -0.064066                      -0.051730             0        0               0          2           0.000000        1.000000      0.000000             0.000000
+
+Patient-level heterogeneity:
+Patients with mixed response: 165 / 298
+Median topology entropy: 0.6653
+Mean topology entropy: 0.5299
+
+Important caveat:
+Patient total volumes are row-level proxies and may double-count follow-up volume in MERGING cases.
+For manuscript-grade burden trajectories, merging lesions should be deduplicated or analyzed separately.
+
+Saved files:
+<PROJECT_ROOT>/results/longitudinal/17_longitudinal_lesion_response_matrix.csv
+<PROJECT_ROOT>/results/longitudinal/17_patient_level_longitudinal_response_summary.csv
+<PROJECT_ROOT>/results/longitudinal/17_organ_level_longitudinal_response_summary.csv
+<PROJECT_ROOT>/results/longitudinal/17_patient_organ_longitudinal_response_matrix.csv
+====================================================================================================

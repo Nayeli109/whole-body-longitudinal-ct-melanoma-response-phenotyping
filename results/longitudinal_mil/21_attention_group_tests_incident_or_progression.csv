@@ -1,0 +1,4 @@
+endpoint,grouping,groups_included,h_statistic,p_value
+incident_or_progression,topology_class,"DISAPPEARING, MERGING, NEWLYAPPEARING, UNCHANGED",118.729681807433,1.4488038909597402e-25
+incident_or_progression,response_phenotype,"merging, new_lesion, persistent_decreasing_gt30pct, persistent_increasing_gt20pct, persistent_stable_minus30_to_plus20pct, resolved_disappearing",378.2168091726724,1.4659990236535452e-79
+incident_or_progression,lesion_type,"Adrenals, Liver, Lung, Lymph node, Others, Skeleton, Soft tissue / Skin, Spleen, unclear",132.22932185407004,9.757994310876007e-25

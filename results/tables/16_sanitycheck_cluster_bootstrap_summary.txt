@@ -1,0 +1,15 @@
+====================================================================================================
+Sanity check + patient-cluster bootstrap for headline models
+====================================================================================================
+
+                                                           model    n  positives  negatives    auroc  auroc_inverted    auprc  balanced_accuracy  accuracy       f1  precision  sensitivity  specificity   tn  fp  fn  tp  cluster_boot_auc_mean  cluster_boot_auc_ci_low  cluster_boot_auc_ci_high  cluster_boot_n_valid
+                      prev_liver_best_recomputed_volume_logistic  485        141        344 0.709539        0.290461 0.441408           0.673852  0.641237 0.549223   0.432653     0.751773     0.595930  205 139  35 106               0.711700                 0.628568                  0.796934                  2000
+prev_general_best_ct_intensity_metadata_logistic_plus_small3dcnn 3746       1247       2499 0.682349        0.317651 0.460101           0.647351  0.632408 0.556236   0.464978     0.692061     0.602641 1506 993 384 863               0.682456                 0.636904                  0.725667                  2000
+                               new_hybrid_all_3dresnet_attention 3746       1247       2499 0.599621        0.400379 0.385572           0.561732  0.580085 0.445541   0.397484     0.506816     0.616647 1541 958 615 632               0.600478                 0.553531                  0.644659                  2000
+                             new_hybrid_liver_3dresnet_attention  485        141        344 0.452056        0.547944 0.289916           0.517019  0.620619 0.292308   0.319328     0.269504     0.764535  263  81 103  38               0.463310                 0.319502                  0.609600                  2000
+
+Interpretation rule:
+- If auroc_inverted is much higher than auroc, inspect label/probability direction.
+- If cluster-bootstrap CIs are wide, avoid strong claims from small subgroups.
+
+====================================================================================================

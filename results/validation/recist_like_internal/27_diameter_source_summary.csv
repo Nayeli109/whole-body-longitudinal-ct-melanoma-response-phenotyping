@@ -1,0 +1,5 @@
+source,n_bl,n_fu
+mask_axial_diameter,3857,3152
+volume_equivalent_fallback_after_mask,55,40
+zero_disappearing_followup,0,1247
+zero_newlyappearing_baseline,527,0

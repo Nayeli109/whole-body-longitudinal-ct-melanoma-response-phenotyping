@@ -1,0 +1,137 @@
+====================================================================================================
+Patient-level Attention-MIL for longitudinal response phenotyping
+Endpoint: incident_or_progression
+Patients: 298
+Label counts: {0: 197, 1: 101}
+Organs encoded: ['Adrenals', 'CNS', 'Heart', 'Kidney', 'Liver', 'Lung', 'Lymph node', 'Others', 'Skeleton', 'Soft tissue / Skin', 'Spleen', 'unclear']
+Device: cpu
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Fold 0: train=190 val=47 test=61 train_pos=64 train_neg=126 in_dim=22
+fold=0 epoch=001 loss=0.7494 val_auc=0.9980 val_bacc=0.9526 best_auc=0.9980@1 bad=0
+fold=0 epoch=010 loss=0.2750 val_auc=0.9859 val_bacc=0.9214 best_auc=1.0000@2 bad=8
+fold=0 epoch=020 loss=0.2491 val_auc=0.9657 val_bacc=0.9214 best_auc=1.0000@2 bad=18
+fold=0 epoch=030 loss=0.0518 val_auc=0.9859 val_bacc=0.9214 best_auc=1.0000@2 bad=28
+fold=0 epoch=040 loss=0.0495 val_auc=0.9738 val_bacc=0.9375 best_auc=1.0000@2 bad=38
+Early stopping fold 0 at epoch 47
+Fold 0 final: train_auc=0.9852 val_auc=1.0000 test_auc=0.9952 test_bacc@thr=0.9750
+----------------------------------------------------------------------------------------------------
+Fold 1: train=191 val=47 test=60 train_pos=65 train_neg=126 in_dim=22
+fold=1 epoch=001 loss=0.5237 val_auc=0.9798 val_bacc=0.9355 best_auc=0.9798@1 bad=0
+fold=1 epoch=010 loss=0.2000 val_auc=0.9698 val_bacc=0.9052 best_auc=0.9859@5 bad=5
+fold=1 epoch=020 loss=0.0630 val_auc=0.9556 val_bacc=0.8740 best_auc=0.9899@13 bad=7
+fold=1 epoch=030 loss=0.0577 val_auc=0.9496 val_bacc=0.8579 best_auc=0.9899@13 bad=17
+fold=1 epoch=040 loss=0.0084 val_auc=0.9607 val_bacc=0.8740 best_auc=0.9899@13 bad=27
+fold=1 epoch=050 loss=0.0078 val_auc=0.9879 val_bacc=0.9052 best_auc=0.9899@13 bad=37
+Early stopping fold 1 at epoch 58
+Fold 1 final: train_auc=0.9998 val_auc=0.9899 test_auc=0.9788 test_bacc@thr=0.8625
+----------------------------------------------------------------------------------------------------
+Fold 2: train=191 val=48 test=59 train_pos=65 train_neg=126 in_dim=22
+fold=2 epoch=001 loss=0.6836 val_auc=0.9746 val_bacc=0.9062 best_auc=0.9746@1 bad=0
+fold=2 epoch=010 loss=0.2737 val_auc=0.9922 val_bacc=0.9375 best_auc=0.9922@9 bad=1
+fold=2 epoch=020 loss=0.2319 val_auc=0.9766 val_bacc=0.9375 best_auc=0.9922@9 bad=11
+fold=2 epoch=030 loss=0.0312 val_auc=0.9990 val_bacc=0.9219 best_auc=1.0000@28 bad=2
+fold=2 epoch=040 loss=0.0074 val_auc=0.9873 val_bacc=0.9531 best_auc=1.0000@28 bad=12
+fold=2 epoch=050 loss=0.0394 val_auc=0.9688 val_bacc=0.9375 best_auc=1.0000@28 bad=22
+fold=2 epoch=060 loss=0.2342 val_auc=0.9844 val_bacc=0.9531 best_auc=1.0000@28 bad=32
+fold=2 epoch=070 loss=0.0426 val_auc=0.9688 val_bacc=0.9375 best_auc=1.0000@28 bad=42
+Early stopping fold 2 at epoch 73
+Fold 2 final: train_auc=0.9994 val_auc=1.0000 test_auc=0.9872 test_bacc@thr=0.9494
+----------------------------------------------------------------------------------------------------
+Fold 3: train=191 val=48 test=59 train_pos=65 train_neg=126 in_dim=22
+fold=3 epoch=001 loss=0.5811 val_auc=0.9844 val_bacc=0.9219 best_auc=0.9844@1 bad=0
+fold=3 epoch=010 loss=0.1341 val_auc=0.9961 val_bacc=0.9531 best_auc=0.9961@2 bad=8
+fold=3 epoch=020 loss=0.0134 val_auc=0.9648 val_bacc=0.8125 best_auc=0.9961@2 bad=18
+fold=3 epoch=030 loss=0.0000 val_auc=0.9883 val_bacc=0.8594 best_auc=0.9961@2 bad=28
+fold=3 epoch=040 loss=0.0000 val_auc=0.9922 val_bacc=0.8906 best_auc=0.9961@2 bad=38
+Early stopping fold 3 at epoch 47
+Fold 3 final: train_auc=0.9993 val_auc=0.9961 test_auc=0.9667 test_bacc@thr=0.8981
+----------------------------------------------------------------------------------------------------
+Fold 4: train=191 val=48 test=59 train_pos=65 train_neg=126 in_dim=22
+fold=4 epoch=001 loss=0.6310 val_auc=0.9492 val_bacc=0.8438 best_auc=0.9492@1 bad=0
+fold=4 epoch=010 loss=0.1086 val_auc=0.9668 val_bacc=0.9375 best_auc=0.9668@10 bad=0
+fold=4 epoch=020 loss=0.1536 val_auc=0.9609 val_bacc=0.8125 best_auc=0.9688@19 bad=1
+fold=4 epoch=030 loss=0.0967 val_auc=0.9395 val_bacc=0.9062 best_auc=0.9688@19 bad=11
+fold=4 epoch=040 loss=0.0006 val_auc=0.9697 val_bacc=0.9062 best_auc=0.9697@40 bad=0
+fold=4 epoch=050 loss=0.0151 val_auc=0.9473 val_bacc=0.8906 best_auc=0.9697@40 bad=10
+fold=4 epoch=060 loss=0.0882 val_auc=0.8926 val_bacc=0.8750 best_auc=0.9697@40 bad=20
+fold=4 epoch=070 loss=0.0646 val_auc=0.9375 val_bacc=0.9062 best_auc=0.9697@40 bad=30
+fold=4 epoch=080 loss=0.0002 val_auc=0.9199 val_bacc=0.8594 best_auc=0.9697@40 bad=40
+Early stopping fold 4 at epoch 85
+Fold 4 final: train_auc=1.0000 val_auc=0.9697 test_auc=0.9641 test_bacc@thr=0.9115
+====================================================================================================
+Patient-level Attention-MIL longitudinal response phenotyping
+====================================================================================================
+Endpoint: incident_or_progression
+Patients: 298
+Label counts: {0: 197, 1: 101}
+
+OOF metrics at threshold 0.5:
+auroc: 0.9617530280946877
+auprc: 0.9444282650462771
+balanced_accuracy: 0.9124239835151028
+accuracy: 0.9161073825503355
+f1: 0.8792270531400966
+precision: 0.8584905660377359
+sensitivity: 0.900990099009901
+specificity: 0.9238578680203046
+tp: 91
+tn: 182
+fp: 15
+fn: 10
+
+OOF metrics using validation-selected thresholds:
+balanced_accuracy: 0.9197869025481229
+accuracy: 0.9194630872483222
+f1: 0.8857142857142858
+precision: 0.8532110091743119
+sensitivity: 0.9207920792079208
+specificity: 0.9187817258883249
+tp: 93
+tn: 181
+fp: 16
+fn: 8
+
+Fold metrics:
+{'fold': 0, 'best_epoch': 2, 'train_n': 190, 'val_n': 47, 'test_n': 61, 'train_auroc': 0.9852430555555556, 'val_auroc': 1.0, 'test_auroc': 0.9952380952380953, 'test_auprc': 0.99121068717342, 'test_bacc_0_5': 0.9511904761904761, 'val_selected_threshold': 0.05, 'test_bacc_val_threshold': 0.975, 'test_f1_val_threshold': 0.9545454545454545}
+{'fold': 1, 'best_epoch': 13, 'train_n': 191, 'val_n': 47, 'test_n': 60, 'train_auroc': 0.9997557997557998, 'val_auroc': 0.9899193548387096, 'test_auroc': 0.97875, 'test_auprc': 0.9572459800784608, 'test_bacc_0_5': 0.8625, 'val_selected_threshold': 0.5399999999999999, 'test_bacc_val_threshold': 0.8625, 'test_f1_val_threshold': 0.8205128205128205}
+{'fold': 2, 'best_epoch': 28, 'train_n': 191, 'val_n': 48, 'test_n': 59, 'train_auroc': 0.9993894993894994, 'val_auroc': 1.0, 'test_auroc': 0.9871794871794872, 'test_auprc': 0.9768875620423609, 'test_bacc_0_5': 0.9493589743589743, 'val_selected_threshold': 0.05, 'test_bacc_val_threshold': 0.9493589743589743, 'test_f1_val_threshold': 0.9268292682926829}
+{'fold': 3, 'best_epoch': 2, 'train_n': 191, 'val_n': 48, 'test_n': 59, 'train_auroc': 0.9992673992673993, 'val_auroc': 0.99609375, 'test_auroc': 0.9666666666666667, 'test_auprc': 0.9416723102319079, 'test_bacc_0_5': 0.8730769230769231, 'val_selected_threshold': 0.08, 'test_bacc_val_threshold': 0.898076923076923, 'test_f1_val_threshold': 0.8444444444444444}
+{'fold': 4, 'best_epoch': 40, 'train_n': 191, 'val_n': 48, 'test_n': 59, 'train_auroc': 1.0, 'val_auroc': 0.9697265625, 'test_auroc': 0.9641025641025641, 'test_auprc': 0.9609287054409006, 'test_bacc_0_5': 0.9243589743589744, 'val_selected_threshold': 0.05, 'test_bacc_val_threshold': 0.9115384615384616, 'test_f1_val_threshold': 0.8780487804878048}
+
+Top attention-weighted lesions:
+{'fold': 0, 'patient_id': '31b7b72368', 'lesion_id': '1', 'lesion_type': 'Lymph node', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '2227.181945800781', 'volume_fu_state': '653.2367706298828', 'delta_log_volume': '-1.2254719404579664', 'relative_volume_change': '-0.7066980666480698', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 0.0006092114490456879}
+{'fold': 0, 'patient_id': '7ef605fc8d', 'lesion_id': '1', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '230297.78260424244', 'volume_fu_state': '18983.6793465151', 'delta_log_volume': '-2.49574521697474', 'relative_volume_change': '-0.9175689877173598', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 0.0007091136649250984}
+{'fold': 0, 'patient_id': '979d472a84', 'lesion_id': '1', 'lesion_type': 'Lung', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '744.9247398376465', 'volume_fu_state': '1671.7529296875', 'delta_log_volume': '0.8076012989028074', 'relative_volume_change': '1.2441903729118355', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.9900312423706055}
+{'fold': 0, 'patient_id': 'a8c88a0055', 'lesion_id': '8', 'lesion_type': 'Liver', 'topology_class': 'DISAPPEARING', 'response_phenotype': 'resolved_disappearing', 'volume_bl_state': '19171.305255889893', 'volume_fu_state': '0.0', 'delta_log_volume': '-9.861222082116564', 'relative_volume_change': '-1.0', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 0.0005727291572839022}
+{'fold': 0, 'patient_id': 'e56954b4f6', 'lesion_id': '1', 'lesion_type': 'Lymph node', 'topology_class': 'DISAPPEARING', 'response_phenotype': 'resolved_disappearing', 'volume_bl_state': '49992.096336364746', 'volume_fu_state': '0.0', 'delta_log_volume': '-10.819640201604585', 'relative_volume_change': '-1.0', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 0.0005646413774229586}
+{'fold': 1, 'patient_id': '006f52e910', 'lesion_id': '1', 'lesion_type': 'Others', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '22814.898387908936', 'volume_fu_state': '1458.1858978271484', 'delta_log_volume': '-2.74957891470339', 'relative_volume_change': '-0.9360862418480052', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 3.6085709780309116e-06}
+{'fold': 1, 'patient_id': '091d584fce', 'lesion_id': '1', 'lesion_type': 'Lymph node', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '1109.972900390625', 'volume_fu_state': '4259.7636795043945', 'delta_log_volume': '1.3442122934317222', 'relative_volume_change': '2.837718630792955', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.9999942779541016}
+{'fold': 1, 'patient_id': '1d7f7abc18', 'lesion_id': '1', 'lesion_type': 'Lymph node', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '35929.51320648193', 'volume_fu_state': '739.3507690429688', 'delta_log_volume': '-3.8822180774045147', 'relative_volume_change': '-0.9794221879713755', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 2.642865638335934e-06}
+{'fold': 1, 'patient_id': '502e4a1693', 'lesion_id': '1', 'lesion_type': 'Lung', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '148.773193359375', 'volume_fu_state': '180.24444580078125', 'delta_log_volume': '0.19072454387463544', 'relative_volume_change': '0.21153846153846154', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.007034007925540209}
+{'fold': 1, 'patient_id': '73278a4a86', 'lesion_id': '2', 'lesion_type': 'unclear', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '809275.2319335938', 'volume_fu_state': '262227.600894928', 'delta_log_volume': '-1.1269236615638576', 'relative_volume_change': '-0.6759722890957752', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 9.658147973823361e-06}
+{'fold': 1, 'patient_id': 'a3c65c2974', 'lesion_id': '1', 'lesion_type': 'Others', 'topology_class': 'DISAPPEARING', 'response_phenotype': 'resolved_disappearing', 'volume_bl_state': '547350.2813720703', 'volume_fu_state': '0.0', 'delta_log_volume': '-13.212846071576953', 'relative_volume_change': '-1.0', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 5.000679720978951e-06}
+{'fold': 1, 'patient_id': 'bd4c9ab730', 'lesion_id': '1', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '3160.8185119628906', 'volume_fu_state': '4211.340419769287', 'delta_log_volume': '0.2868710718697116', 'relative_volume_change': '0.3323575535357185', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.14049701392650604}
+{'fold': 2, 'patient_id': '0777d5c17d', 'lesion_id': '1', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'DISAPPEARING', 'response_phenotype': 'resolved_disappearing', 'volume_bl_state': '70.08935546875', 'volume_fu_state': '0.0', 'delta_log_volume': '-4.263937613487997', 'relative_volume_change': '-1.0', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 4.057425758219324e-05}
+{'fold': 2, 'patient_id': '207f466f93', 'lesion_id': '1', 'lesion_type': 'Liver', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '1454.0180397033691', 'volume_fu_state': '458.6628723144531', 'delta_log_volume': '-1.1522802434325135', 'relative_volume_change': '-0.6845548956132457', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 4.3658200610252607e-08}
+{'fold': 2, 'patient_id': 'bf8229696f', 'lesion_id': '1', 'lesion_type': 'Lung', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '920.6682472229004', 'volume_fu_state': '3038.2281188964844', 'delta_log_volume': '1.193173513726296', 'relative_volume_change': '2.300024876562195', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.9999264478683472}
+{'fold': 2, 'patient_id': 'd296c101da', 'lesion_id': '1', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'DISAPPEARING', 'response_phenotype': 'resolved_disappearing', 'volume_bl_state': '204.04747009277344', 'volume_fu_state': '0.0', 'delta_log_volume': '-5.323241513760362', 'relative_volume_change': '-1.0', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 1.9167883635873295e-07}
+{'fold': 3, 'patient_id': '6c9882bbac', 'lesion_id': '1', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '15818.798446655272', 'volume_fu_state': '64615.43273925781', 'delta_log_volume': '1.4072065333643202', 'relative_volume_change': '3.0847244471289224', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.9963365793228149}
+{'fold': 3, 'patient_id': 'a597e50502', 'lesion_id': '1', 'lesion_type': 'Others', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '2443.1867599487305', 'volume_fu_state': '72489.63793945312', 'delta_log_volume': '3.38974496757199', 'relative_volume_change': '28.670117376116714', 'attention_weight': 1.0, 'patient_y_true': 1, 'patient_y_prob': 0.9993615746498108}
+{'fold': 4, 'patient_id': '0aa1883c64', 'lesion_id': '1', 'lesion_type': 'Lymph node', 'topology_class': 'DISAPPEARING', 'response_phenotype': 'resolved_disappearing', 'volume_bl_state': '1918.207878112793', 'volume_fu_state': '0.0', 'delta_log_volume': '-7.559667816411179', 'relative_volume_change': '-1.0', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 1.5255411378589656e-09}
+{'fold': 4, 'patient_id': '757b505cfd', 'lesion_id': '1', 'lesion_type': 'Lung', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_decreasing_gt30pct', 'volume_bl_state': '320.6877136230469', 'volume_fu_state': '177.97119140625', 'delta_log_volume': '-0.5863563904591436', 'relative_volume_change': '-0.44503270987348564', 'attention_weight': 1.0, 'patient_y_true': 0, 'patient_y_prob': 0.21155177056789398}
+{'fold': 4, 'patient_id': '6cdd60ea00', 'lesion_id': '1', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '6932.258605957031', 'volume_fu_state': '19193.974822998047', 'delta_log_volume': '1.0183185968140283', 'relative_volume_change': '1.7687909401568305', 'attention_weight': 0.9984221458435059, 'patient_y_true': 1, 'patient_y_prob': 0.9999998807907104}
+{'fold': 4, 'patient_id': '671f8ff3e6', 'lesion_id': '31', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'NEWLYAPPEARING', 'response_phenotype': 'new_lesion', 'volume_bl_state': '0.0', 'volume_fu_state': '31.47125244140625', 'delta_log_volume': '3.4803551576346843', 'relative_volume_change': '', 'attention_weight': 0.9699925184249878, 'patient_y_true': 1, 'patient_y_prob': 0.9999997615814209}
+{'fold': 4, 'patient_id': '307fd7f231', 'lesion_id': '1', 'lesion_type': 'Adrenals', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_stable_minus30_to_plus20pct', 'volume_bl_state': '25294.748291015625', 'volume_fu_state': '26484.03783416748', 'delta_log_volume': '0.04594363363580811', 'relative_volume_change': '0.04701725154443526', 'attention_weight': 0.9649757742881775, 'patient_y_true': 0, 'patient_y_prob': 0.0012875930406153202}
+{'fold': 4, 'patient_id': '65b9eea6e1', 'lesion_id': '4', 'lesion_type': 'Lymph node', 'topology_class': 'NEWLYAPPEARING', 'response_phenotype': 'new_lesion', 'volume_bl_state': '0.0', 'volume_fu_state': '10362.62109375', 'delta_log_volume': '9.246056981167088', 'relative_volume_change': '', 'attention_weight': 0.9612349271774292, 'patient_y_true': 1, 'patient_y_prob': 0.9999998807907104}
+{'fold': 1, 'patient_id': 'b1d10e7baf', 'lesion_id': '3', 'lesion_type': 'Soft tissue / Skin', 'topology_class': 'MERGING', 'response_phenotype': 'merging', 'volume_bl_state': '22001.0', 'volume_fu_state': '78747.39563941956', 'delta_log_volume': '1.2751245463482022', 'relative_volume_change': '2.579264380683585', 'attention_weight': 0.9570095539093018, 'patient_y_true': 1, 'patient_y_prob': 0.9995275735855103}
+{'fold': 1, 'patient_id': '9dcb88e013', 'lesion_id': '7', 'lesion_type': 'Liver', 'topology_class': 'NEWLYAPPEARING', 'response_phenotype': 'new_lesion', 'volume_bl_state': '0.0', 'volume_fu_state': '1271.3473320007324', 'delta_log_volume': '7.1486187663750425', 'relative_volume_change': '', 'attention_weight': 0.953631579875946, 'patient_y_true': 1, 'patient_y_prob': 0.9999904632568359}
+{'fold': 1, 'patient_id': 'c4258e0f53', 'lesion_id': '9', 'lesion_type': 'Lymph node', 'topology_class': 'NEWLYAPPEARING', 'response_phenotype': 'new_lesion', 'volume_bl_state': '0.0', 'volume_fu_state': '907.4272613525392', 'delta_log_volume': '6.8117148200767215', 'relative_volume_change': '', 'attention_weight': 0.9494301080703735, 'patient_y_true': 1, 'patient_y_prob': 0.9999958276748657}
+{'fold': 4, 'patient_id': 'f899139df5', 'lesion_id': '7', 'lesion_type': 'Lymph node', 'topology_class': 'NEWLYAPPEARING', 'response_phenotype': 'new_lesion', 'volume_bl_state': '0.0', 'volume_fu_state': '7987.67578125', 'delta_log_volume': '8.985780290512949', 'relative_volume_change': '', 'attention_weight': 0.9396488666534424, 'patient_y_true': 1, 'patient_y_prob': 0.9999998807907104}
+{'fold': 4, 'patient_id': '47d1e99058', 'lesion_id': '1', 'lesion_type': 'Lymph node', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_stable_minus30_to_plus20pct', 'volume_bl_state': '650.5168304443359', 'volume_fu_state': '574.6129531860352', 'delta_log_volume': '-0.12386775104918435', 'relative_volume_change': '-0.11668241881836415', 'attention_weight': 0.9061209559440613, 'patient_y_true': 0, 'patient_y_prob': 8.738583346712403e-06}
+{'fold': 4, 'patient_id': '3644a684f9', 'lesion_id': '2', 'lesion_type': 'Liver', 'topology_class': 'UNCHANGED', 'response_phenotype': 'persistent_increasing_gt20pct', 'volume_bl_state': '746.2191581726074', 'volume_fu_state': '3364.108543395996', 'delta_log_volume': '1.5048569716013045', 'relative_volume_change': '3.508204468556202', 'attention_weight': 0.9014601707458496, 'patient_y_true': 1, 'patient_y_prob': 0.9999986886978149}
+
+Saved: <PROJECT_ROOT>/results/longitudinal_mil/attention_mil_incident_or_progression/19_attention_mil_incident_or_progression_fold_metrics.csv
+Saved: <PROJECT_ROOT>/results/longitudinal_mil/attention_mil_incident_or_progression/19_attention_mil_incident_or_progression_patient_oof_predictions.csv
+Saved: <PROJECT_ROOT>/results/longitudinal_mil/attention_mil_incident_or_progression/19_attention_mil_incident_or_progression_lesion_attention_weights.csv
+====================================================================================================

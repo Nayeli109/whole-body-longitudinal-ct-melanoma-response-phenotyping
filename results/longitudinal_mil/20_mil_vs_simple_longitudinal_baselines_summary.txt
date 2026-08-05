@@ -1,0 +1,27 @@
+==============================================================================================================
+MIL vs simple longitudinal baselines
+==============================================================================================================
+
+Purpose:
+This analysis tests whether Attention-MIL provides value beyond simple longitudinal rules/features.
+The deterministic rule is expected to be near-perfect because it matches the endpoint definition.
+
+               endpoint                              model                     feature_set   n  positives  negatives    auroc    auprc  balanced_accuracy  accuracy       f1  precision  sensitivity  specificity  tn  fp  fn  tp  auc_boot_mean  auc_ci_low  auc_ci_high  n_boot
+incident_or_progression deterministic_rule_same_definition                     oracle_rule 298        101        197 1.000000 1.000000           1.000000  1.000000 1.000000   1.000000     1.000000     1.000000 197   0   0 101       1.000000    1.000000     1.000000    2000
+incident_or_progression             random_forest_balanced topology_counts_oracle_features 298        101        197 1.000000 1.000000           1.000000  1.000000 1.000000   1.000000     1.000000     1.000000 197   0   0 101       1.000000    1.000000     1.000000    2000
+incident_or_progression             random_forest_balanced  burden_only_no_topology_counts 298        101        197 0.992964 0.986878           0.937553  0.942953 0.916256   0.911765     0.920792     0.954315 188   9   8  93       0.992931    0.986464     0.997615    2000
+incident_or_progression                  logistic_balanced topology_counts_oracle_features 298        101        197 0.978640 0.973230           0.923205  0.946309 0.914894   0.988506     0.851485     0.994924 196   1  15  86       0.978643    0.960064     0.993698    2000
+incident_or_progression                  logistic_balanced  burden_only_no_topology_counts 298        101        197 0.978489 0.967729           0.945168  0.953020 0.930000   0.939394     0.920792     0.969543 191   6   8  93       0.978178    0.955671     0.993617    2000
+incident_or_progression                      attention_mil         longitudinal_lesion_bag 298        101        197 0.961753 0.944428           0.912424  0.916107 0.879227   0.858491     0.900990     0.923858 182  15  10  91       0.961850    0.934813     0.983439    2000
+         mixed_response deterministic_rule_same_definition                     oracle_rule 298        165        133 1.000000 1.000000           1.000000  1.000000 1.000000   1.000000     1.000000     1.000000 133   0   0 165       1.000000    1.000000     1.000000    2000
+         mixed_response             random_forest_balanced  burden_only_no_topology_counts 298        165        133 1.000000 1.000000           1.000000  1.000000 1.000000   1.000000     1.000000     1.000000 133   0   0 165       1.000000    1.000000     1.000000    2000
+         mixed_response             random_forest_balanced topology_counts_oracle_features 298        165        133 1.000000 1.000000           0.996970  0.996644 0.996960   1.000000     0.993939     1.000000 133   0   1 164       1.000000    1.000000     1.000000    2000
+         mixed_response                  logistic_balanced  burden_only_no_topology_counts 298        165        133 0.969970 0.978807           0.914764  0.916107 0.924471   0.921687     0.927273     0.902256 120  13  12 153       0.969935    0.950320     0.985829    2000
+         mixed_response                      attention_mil         longitudinal_lesion_bag 298        165        133 0.969013 0.966663           0.948098  0.953020 0.959064   0.926554     0.993939     0.902256 120  13   1 164       0.969307    0.947766     0.988124    2000
+         mixed_response                  logistic_balanced topology_counts_oracle_features 298        165        133 0.898154 0.909265           0.808817  0.802013 0.806557   0.878571     0.745455     0.872180 116  17  42 123       0.897738    0.859762     0.932159    2000
+
+Interpretation guide:
+- If deterministic_rule_same_definition is perfect, the endpoint is algorithmically defined from the same longitudinal fields.
+- If burden_only baselines are close to MIL, the paper should not claim MIL as the sole novelty.
+- In that case, the manuscript should be framed as a longitudinal monitoring/phenotyping pipeline with interpretable MIL as one component.
+==============================================================================================================

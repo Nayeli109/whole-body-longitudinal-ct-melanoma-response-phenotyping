@@ -1,0 +1,59 @@
+# Raw medical imaging data
+data/
+raw/
+external/
+inputsTr/
+targetsTr/
+imagesTr/
+labelsTr/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Model weights / binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environments
+longct_env/
+venv/
+.env
+.venv/
+
+# Credentials / keys
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.token
+*token*
+*secret*
+*password*
+
+# Cluster / OS artifacts
+logs/
+slurm-*.out
+*.out
+*.err
+.DS_Store

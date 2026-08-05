@@ -1,0 +1,3 @@
+split,n_patients,mixed_response_n,mixed_response_percent,incident_or_progression_n,incident_or_progression_percent,median_n_lesions,iqr_n_lesions,median_matched_relative_burden_change,median_lesion_change_std,median_monitoring_index
+development,208,108,51.92307692307693,70,33.65384615384615,8.0,17.0,-0.5002282778534352,0.4353156137754629,-0.9195175317202994
+locked_test,90,57,63.33333333333333,31,34.44444444444444,9.0,16.75,-0.5631269524781742,0.4255752663201418,-0.9233569416879603

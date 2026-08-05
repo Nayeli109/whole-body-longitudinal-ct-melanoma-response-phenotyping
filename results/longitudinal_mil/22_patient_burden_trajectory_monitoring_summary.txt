@@ -1,0 +1,53 @@
+====================================================================================================
+Patient-level burden trajectory monitoring module
+====================================================================================================
+Patients: 298
+
+Monitoring state distribution:
+                monitoring_state   n   percent
+          mixed_regression_state 117 39.261745
+       incident_new_lesion_state  56 18.791946
+ matched_burden_regression_state  53 17.785235
+matched_burden_progression_state  45 15.100671
+             stable_burden_state  15  5.033557
+              mixed_stable_state  12  4.026846
+
+Trajectory variables:
+       matched_relative_burden_change  new_lesion_burden_fu  lesion_change_std  lesion_change_iqr  burden_heterogeneity_monitoring_index
+count                      298.000000            298.000000         298.000000         298.000000                             298.000000
+mean                         0.668339           4335.471022           2.167525           1.154230                               0.000000
+std                          3.613332          33460.247892           5.856690           2.563390                               1.935502
+min                         -1.000000              0.000000           0.000000           0.000000                              -1.114587
+25%                         -0.852880              0.000000           0.145605           0.090451                              -1.046412
+50%                         -0.518344              0.000000           0.435316           0.370875                              -0.922245
+75%                          0.529583              0.000000           1.684018           0.947886                              -0.109576
+max                         31.286434         558305.308777          49.151335          27.185919                               9.645542
+
+Mixed response by monitoring state:
+mixed_response                     0    1
+monitoring_state                         
+incident_new_lesion_state         33   23
+matched_burden_progression_state  32   13
+matched_burden_regression_state   53    0
+mixed_regression_state             0  117
+mixed_stable_state                 0   12
+stable_burden_state               15    0
+
+Incident/progression by monitoring state:
+incident_or_progression             0   1
+monitoring_state                         
+incident_new_lesion_state           0  56
+matched_burden_progression_state    0  45
+matched_burden_regression_state    53   0
+mixed_regression_state            117   0
+mixed_stable_state                 12   0
+stable_burden_state                15   0
+
+Important manuscript wording:
+- This is a patient-level longitudinal burden-trajectory monitoring module.
+- The monitoring index is descriptive and standardized, not externally calibrated.
+- Matched burden excludes NEWLYAPPEARING and MERGING to avoid baseline-zero and merging double-counting artifacts.
+- New lesion burden and merging events are modeled as separate longitudinal signals.
+
+Saved: <PROJECT_ROOT>/results/longitudinal_mil/22_patient_burden_trajectory_monitoring.csv
+====================================================================================================

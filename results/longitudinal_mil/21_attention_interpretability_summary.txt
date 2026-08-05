@@ -1,0 +1,13 @@
+==============================================================================================================
+Attention-MIL interpretability summary
+==============================================================================================================
+
+               endpoint  n_attention_rows  n_patients  single_lesion_patients  multi_lesion_patients  median_attention_entropy_all  mean_attention_entropy_all  median_max_attention  mean_max_attention
+         mixed_response              4439         298                      20                    278                      0.807167                    0.637167              0.324597            0.421431
+incident_or_progression              4439         298                      20                    278                      0.958461                    0.814811              0.241176            0.338868
+
+Interpretation:
+- Very high max attention or low attention entropy means the model usually selects one dominant lesion per patient.
+- This is useful only if dominant lesions correspond to clinically meaningful phenotypes such as new lesions, progressing lesions, or disappearing lesions.
+- Use the by-topology, by-phenotype, and by-organ CSVs for manuscript figures.
+==============================================================================================================

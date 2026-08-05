@@ -1,0 +1,6 @@
+endpoint,variable,n,spearman_rho,p_value
+mixed_response,abs_delta_log_volume,4439,0.3159885986763563,1.6853356475719415e-103
+mixed_response,delta_log_volume,4439,-0.3331766170080083,1.5355256641911301e-115
+mixed_response,relative_volume_change,3912,-0.31195925877426317,4.793550702014049e-89
+mixed_response,volume_bl_state,4439,0.07310792884641147,1.0824237457973825e-06
+mixed_response,volume_fu_state,4439,-0.2739867414962294,2.839759134816611e-77

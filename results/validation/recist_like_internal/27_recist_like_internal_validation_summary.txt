@@ -1,0 +1,111 @@
+==============================================================================================================
+Internal RECIST-like target-lesion validation
+==============================================================================================================
+
+Status:
+- The previous SLURM job completed the computationally expensive diameter extraction and generated all core CSV outputs.
+- The job failed only during construction of the diameter-source summary table due to a pandas reset_index naming conflict.
+- This file was reconstructed from the already generated outputs; no masks were recalculated.
+
+Important wording:
+- This is an automated RECIST-like surrogate, not clinical RECIST 1.1.
+- Target-lesion selection is capped at 5 total lesions and 2 per organ.
+- Response uses mask-derived approximate axial diameters when available, with volume-equivalent fallback.
+- The RECIST-like-with-new-lesions comparator includes whole-body new lesion presence as PD.
+- The target-diameter-only comparator excludes new lesions and is used to quantify target-diameter information loss.
+
+Lesion diameter table: <PROJECT_ROOT>/results/validation/recist_like_internal/27_lesion_recist_like_diameters.csv
+Patient RECIST-like response table: <PROJECT_ROOT>/results/validation/recist_like_internal/27_patient_recist_like_internal_response.csv
+Discordance rate table: <PROJECT_ROOT>/results/validation/recist_like_internal/27_recist_like_internal_discordance_rates.csv
+
+Diameter source summary:
+                               source  n_bl  n_fu
+                  mask_axial_diameter  3857  3152
+volume_equivalent_fallback_after_mask    55    40
+           zero_disappearing_followup     0  1247
+         zero_newlyappearing_baseline   527     0
+
+Selected-lesion patient summary:
+         selection_mode       split  n_patients  median_selected_n  mean_selected_n  n_not_evaluable  n_PD_with_new  n_PR_or_CR  n_SD
+annotated_target_capped development         208                2.0         1.951923                8             49          97    54
+annotated_target_capped locked_test          90                2.0         2.055556                5             25          42    18
+   auto_largest5_capped development         208                3.0         3.403846                0             60          97    51
+   auto_largest5_capped locked_test          90                3.0         3.400000                0             23          43    24
+
+RECIST-like class counts:
+         selection_mode       split recist_like_class_with_new_lesions  n
+annotated_target_capped development                                 CR 21
+annotated_target_capped development                                 PD 49
+annotated_target_capped development                                 PR 76
+annotated_target_capped development                                 SD 54
+annotated_target_capped development                      not_evaluable  8
+annotated_target_capped locked_test                                 CR  9
+annotated_target_capped locked_test                                 PD 25
+annotated_target_capped locked_test                                 PR 33
+annotated_target_capped locked_test                                 SD 18
+annotated_target_capped locked_test                      not_evaluable  5
+   auto_largest5_capped development                                 CR 10
+   auto_largest5_capped development                                 PD 60
+   auto_largest5_capped development                                 PR 87
+   auto_largest5_capped development                                 SD 51
+   auto_largest5_capped locked_test                                 CR  8
+   auto_largest5_capped locked_test                                 PD 23
+   auto_largest5_capped locked_test                                 PR 35
+   auto_largest5_capped locked_test                                 SD 24
+
+Target-diameter-only class counts:
+         selection_mode       split target_diameter_only_class  n
+annotated_target_capped development                         CR 23
+annotated_target_capped development                         PD 37
+annotated_target_capped development                         PR 79
+annotated_target_capped development                         SD 61
+annotated_target_capped development              not_evaluable  8
+annotated_target_capped locked_test                         CR 10
+annotated_target_capped locked_test                         PD 13
+annotated_target_capped locked_test                         PR 34
+annotated_target_capped locked_test                         SD 28
+annotated_target_capped locked_test              not_evaluable  5
+   auto_largest5_capped development                         CR 11
+   auto_largest5_capped development                         PD 48
+   auto_largest5_capped development                         PR 90
+   auto_largest5_capped development                         SD 59
+   auto_largest5_capped locked_test                         CR  9
+   auto_largest5_capped locked_test                         PD 14
+   auto_largest5_capped locked_test                         PR 36
+   auto_largest5_capped locked_test                         SD 31
+
+Main discordance rates, annotated target capped mode:
+         selection_mode       split                                                        metric  n_evaluable  n_cases  rate_percent  ci_low_percent  ci_high_percent
+annotated_target_capped         all                              recist_state_discordant_with_new          285      170     59.649123       54.035088        65.263158
+annotated_target_capped         all                         target_diameter_only_state_discordant          285      194     68.070175       62.807018        73.333333
+annotated_target_capped         all      hidden_wholebody_incident_progression_vs_recist_with_new          285       26      9.122807        5.964912        12.631579
+annotated_target_capped         all hidden_wholebody_incident_progression_vs_target_diameter_only          285       50     17.543860       13.333333        22.105263
+annotated_target_capped         all            missed_wholebody_mixed_response_vs_recist_with_new          285      103     36.140351       30.526316        41.754386
+annotated_target_capped development                              recist_state_discordant_with_new          200      123     61.500000       55.000000        68.000000
+annotated_target_capped development                         target_diameter_only_state_discordant          200      135     67.500000       61.000000        73.500000
+annotated_target_capped development      hidden_wholebody_incident_progression_vs_recist_with_new          200       20     10.000000        6.000000        14.500000
+annotated_target_capped development hidden_wholebody_incident_progression_vs_target_diameter_only          200       32     16.000000       11.000000        21.000000
+annotated_target_capped development            missed_wholebody_mixed_response_vs_recist_with_new          200       63     31.500000       25.487500        38.000000
+annotated_target_capped locked_test                              recist_state_discordant_with_new           85       47     55.294118       44.705882        65.882353
+annotated_target_capped locked_test                         target_diameter_only_state_discordant           85       59     69.411765       58.823529        78.823529
+annotated_target_capped locked_test      hidden_wholebody_incident_progression_vs_recist_with_new           85        6      7.058824        2.352941        12.941176
+annotated_target_capped locked_test hidden_wholebody_incident_progression_vs_target_diameter_only           85       18     21.176471       12.941176        30.588235
+annotated_target_capped locked_test            missed_wholebody_mixed_response_vs_recist_with_new           85       40     47.058824       36.470588        57.647059
+
+Locked-test RECIST-like-with-new-lesions vs whole-body crosstab, annotated targets:
+                      MIXED_like  PD_like  PR_like  SD_like
+RECIST_like_with_new                                       
+CR                             2        0        7        0
+PD                             1       24        0        0
+PR                            28        0        5        0
+SD                             7        6        3        2
+
+Locked-test target-diameter-only vs whole-body crosstab, annotated targets:
+                            MIXED_like  PD_like  PR_like  SD_like
+target_diameter_only_class                                       
+CR                                   2        1        7        0
+PD                                   1       12        0        0
+PR                                  28        1        5        0
+SD                                   7       16        3        2
+
+==============================================================================================================

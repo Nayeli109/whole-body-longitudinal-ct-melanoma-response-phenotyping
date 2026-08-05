@@ -1,0 +1,53 @@
+====================================================================================================
+Endpoint/subgroup screening
+====================================================================================================
+Top models by AUROC:
+                                     screen                feature_set                  model    n  patients  positives  negatives    auroc    auprc  balanced_accuracy       f1                 note
+            liver_DISAPPEARING_vs_UNCHANGED                volume_only      logistic_balanced  485        90        141        344 0.713281 0.498812           0.662224 0.538071 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED                volume_only            extra_trees  485        90        141        344 0.695757 0.466809           0.667636 0.538682 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED           metadata_patient hist_gradient_boosting  485        90        141        344 0.685036 0.506280           0.641483 0.491103 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED                volume_only hist_gradient_boosting  485        90        141        344 0.681212 0.429790           0.667110 0.540541 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only           metadata_patient      logistic_balanced 3746       298       1247       2499 0.670383 0.444388           0.634964 0.547928 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only ct_intensity_plus_metadata      logistic_balanced 3746       298       1247       2499 0.668481 0.444963           0.631537 0.541363 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only ct_intensity_plus_metadata            extra_trees 3746       298       1247       2499 0.661833 0.440328           0.584411 0.420536 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED           metadata_patient            extra_trees  485        90        141        344 0.660564 0.473993           0.615733 0.440945 StratifiedGroupKFold
+   target_lesions_DISAPPEARING_vs_UNCHANGED                volume_only      logistic_balanced  578       282        122        456 0.660393 0.338663           0.619248 0.408060 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata hist_gradient_boosting  485        90        141        344 0.657606 0.510846           0.622474 0.459259 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING                volume_only      logistic_balanced 3912       298       1247       2665 0.654779 0.421307           0.627670 0.527312 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only    ct_shape_intensity_full            extra_trees 3746       298       1247       2499 0.654508 0.417933           0.560757 0.378995 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only                volume_only      logistic_balanced 3746       298       1247       2499 0.653850 0.440496           0.624338 0.535748 StratifiedGroupKFold
+soft_tissue__skin_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata            extra_trees  668       118        297        371 0.652763 0.571189           0.612377 0.526718 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING ct_intensity_plus_metadata            extra_trees 3912       298       1247       2665 0.650305 0.407004           0.558409 0.372052 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING ct_intensity_plus_metadata      logistic_balanced 3912       298       1247       2665 0.649570 0.391894           0.628178 0.525164 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING           metadata_patient      logistic_balanced 3912       298       1247       2665 0.649549 0.393266           0.631782 0.532283 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only    ct_shape_intensity_full      logistic_balanced 3746       298       1247       2499 0.649110 0.425304           0.617510 0.526081 StratifiedGroupKFold
+   target_lesions_DISAPPEARING_vs_UNCHANGED           metadata_patient hist_gradient_boosting  578       282        122        456 0.648646 0.315035           0.576916 0.345070 StratifiedGroupKFold
+soft_tissue__skin_DISAPPEARING_vs_UNCHANGED    ct_shape_intensity_full            extra_trees  668       118        297        371 0.647726 0.562276           0.583422 0.475248 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED    ct_shape_intensity_full hist_gradient_boosting  485        90        141        344 0.644174 0.413373           0.607476 0.437037 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING    ct_shape_intensity_full            extra_trees 3912       298       1247       2665 0.643798 0.389100           0.547498 0.353784 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED                volume_only      logistic_balanced 3168       259       1125       2043 0.638836 0.455003           0.608219 0.536533 StratifiedGroupKFold
+soft_tissue__skin_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata      logistic_balanced  668       118        297        371 0.638578 0.562342           0.598528 0.559603 StratifiedGroupKFold
+         all_DISAPPEARING_vs_UNCHANGED_only                volume_only hist_gradient_boosting 3746       298       1247       2499 0.637556 0.424491           0.617299 0.524009 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata            extra_trees 3168       259       1125       2043 0.637248 0.434086           0.558449 0.403509 StratifiedGroupKFold
+   target_lesions_DISAPPEARING_vs_UNCHANGED           metadata_patient            extra_trees  578       282        122        456 0.636073 0.291586           0.577258 0.338462 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED    ct_shape_intensity_full            extra_trees 3168       259       1125       2043 0.634869 0.422441           0.559738 0.406220 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING    ct_shape_intensity_full      logistic_balanced 3912       298       1247       2665 0.633415 0.378638           0.613430 0.510255 StratifiedGroupKFold
+            liver_DISAPPEARING_vs_UNCHANGED    ct_shape_intensity_full            extra_trees  485        90        141        344 0.633247 0.425886           0.575447 0.362869 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED           metadata_patient      logistic_balanced 3168       259       1125       2043 0.632238 0.422783           0.610269 0.544194 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING                volume_only hist_gradient_boosting 3912       298       1247       2665 0.629991 0.398511           0.610549 0.509324 StratifiedGroupKFold
+  all_DISAPPEARING_vs_PERSISTENT_OR_MERGING           metadata_patient            extra_trees 3912       298       1247       2665 0.629359 0.384146           0.566090 0.426883 StratifiedGroupKFold
+   target_lesions_DISAPPEARING_vs_UNCHANGED           metadata_patient      logistic_balanced  578       282        122        456 0.628973 0.321606           0.606773 0.393352 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata      logistic_balanced 3168       259       1125       2043 0.628960 0.422771           0.598081 0.526127 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata hist_gradient_boosting 3168       259       1125       2043 0.627990 0.428251           0.585179 0.477196 StratifiedGroupKFold
+   target_lesions_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata      logistic_balanced  578       282        122        456 0.627804 0.317316           0.601632 0.385965 StratifiedGroupKFold
+   target_lesions_DISAPPEARING_vs_UNCHANGED ct_intensity_plus_metadata            extra_trees  578       282        122        456 0.627768 0.288897           0.547634 0.253807 StratifiedGroupKFold
+       non_target_DISAPPEARING_vs_UNCHANGED    ct_shape_intensity_full hist_gradient_boosting 3168       259       1125       2043 0.625089 0.432052           0.588903 0.487222 StratifiedGroupKFold
+       lymph_node_DISAPPEARING_vs_UNCHANGED           metadata_patient            extra_trees  817       168        124        693 0.625029 0.261068           0.527632 0.124138 StratifiedGroupKFold
+
+Skipped / small screens:
+                            screen feature_set   model  n  patients  positives  negatives  auroc  auprc  balanced_accuracy  f1                    note
+  spleen_DISAPPEARING_vs_UNCHANGED     SKIPPED SKIPPED 53        14         29         24    NaN    NaN                NaN NaN too_small_or_unbalanced
+skeleton_DISAPPEARING_vs_UNCHANGED     SKIPPED SKIPPED 99        37          4         95    NaN    NaN                NaN NaN too_small_or_unbalanced
+
+Saved: <PROJECT_ROOT>/results/tables/08_endpoint_subgroup_screening_results.csv
+Saved: <PROJECT_ROOT>/results/tables/08_endpoint_subgroup_screening_ranking.csv

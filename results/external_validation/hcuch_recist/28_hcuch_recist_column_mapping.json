@@ -1,0 +1,40 @@
+{
+  "patient_col": "patient_id",
+  "series_uid_col": null,
+  "filename_col": "filename",
+  "foreground_col": "lesion_label_value",
+  "alias_col": "lesion_label_alias",
+  "diam_col": "recist_measurement_mm",
+  "date_col": "study_date",
+  "temporal_col": null,
+  "region_col": "region",
+  "subset_col": "subset",
+  "original_columns": [
+    "patient_id",
+    "subset",
+    "study_date",
+    "study_uuid",
+    "uuid",
+    "filename",
+    "region",
+    "final_3d_objects",
+    "lesion_label_value",
+    "lesion_label_alias",
+    "recist_measurement_mm",
+    "study_order"
+  ],
+  "normalized_columns": [
+    "patient_id",
+    "subset",
+    "study_date",
+    "study_uuid",
+    "uuid",
+    "filename",
+    "region",
+    "final_3d_objects",
+    "lesion_label_value",
+    "lesion_label_alias",
+    "recist_measurement_mm",
+    "study_order"
+  ]
+}

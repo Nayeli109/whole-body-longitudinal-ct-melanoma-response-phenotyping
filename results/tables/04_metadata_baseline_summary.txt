@@ -1,0 +1,89 @@
+==========================================================================================
+Metadata-only baseline models
+==========================================================================================
+Input cohort: <PROJECT_ROOT>/results/tables/modeling_cohort_baseline_lesions_with_folds.csv
+Rows: 3912
+Patients: 298
+
+Endpoint:
+  y=1: DISAPPEARING
+  y=0: PERSISTENT_OR_MERGING
+fate_binary
+PERSISTENT_OR_MERGING    2665
+DISAPPEARING             1247
+
+------------------------------------------------------------------------------------------
+Feature set: volume_only
+Numeric: ['log_volume_bl']
+Categorical: []
+
+Model: dummy_majority
+  OOF AUROC=0.5000 | AUPRC=0.3188 | Balanced Acc=0.5000 | F1=0.0000 | Sensitivity=0.0000 | Specificity=1.0000
+
+Model: dummy_stratified
+  OOF AUROC=0.4978 | AUPRC=0.3178 | Balanced Acc=0.4978 | F1=0.3171 | Sensitivity=0.3184 | Specificity=0.6773
+
+Model: logistic_balanced
+  OOF AUROC=0.6548 | AUPRC=0.4213 | Balanced Acc=0.6277 | F1=0.5273 | Sensitivity=0.6929 | Specificity=0.5625
+
+Model: random_forest_balanced
+  OOF AUROC=0.5924 | AUPRC=0.3910 | Balanced Acc=0.5677 | F1=0.4325 | Sensitivity=0.4779 | Specificity=0.6574
+
+------------------------------------------------------------------------------------------
+Feature set: lesion_metadata
+Numeric: ['log_volume_bl', 'cog_bl_x', 'cog_bl_y', 'cog_bl_z']
+Categorical: ['lesion_type', 'target_lesion']
+
+Model: dummy_majority
+  OOF AUROC=0.5000 | AUPRC=0.3188 | Balanced Acc=0.5000 | F1=0.0000 | Sensitivity=0.0000 | Specificity=1.0000
+
+Model: dummy_stratified
+  OOF AUROC=0.4978 | AUPRC=0.3178 | Balanced Acc=0.4978 | F1=0.3171 | Sensitivity=0.3184 | Specificity=0.6773
+
+Model: logistic_balanced
+  OOF AUROC=0.6496 | AUPRC=0.3949 | Balanced Acc=0.6391 | F1=0.5426 | Sensitivity=0.7386 | Specificity=0.5396
+
+Model: random_forest_balanced
+  OOF AUROC=0.6350 | AUPRC=0.3997 | Balanced Acc=0.5881 | F1=0.4577 | Sensitivity=0.5060 | Specificity=0.6702
+
+------------------------------------------------------------------------------------------
+Feature set: patient_aware_metadata
+Numeric: ['log_volume_bl', 'cog_bl_x', 'cog_bl_y', 'cog_bl_z', 'patient_n_baseline_lesions', 'patient_total_baseline_volume', 'patient_median_baseline_volume', 'patient_max_baseline_volume', 'lesion_volume_fraction_of_patient', 'lesion_volume_rank_within_patient']
+Categorical: ['lesion_type', 'target_lesion']
+
+Model: dummy_majority
+  OOF AUROC=0.5000 | AUPRC=0.3188 | Balanced Acc=0.5000 | F1=0.0000 | Sensitivity=0.0000 | Specificity=1.0000
+
+Model: dummy_stratified
+  OOF AUROC=0.4978 | AUPRC=0.3178 | Balanced Acc=0.4978 | F1=0.3171 | Sensitivity=0.3184 | Specificity=0.6773
+
+Model: logistic_balanced
+  OOF AUROC=0.6495 | AUPRC=0.3933 | Balanced Acc=0.6318 | F1=0.5323 | Sensitivity=0.7041 | Specificity=0.5595
+
+Model: random_forest_balanced
+  OOF AUROC=0.6210 | AUPRC=0.3918 | Balanced Acc=0.5939 | F1=0.4333 | Sensitivity=0.4050 | Specificity=0.7827
+
+==========================================================================================
+OOF model ranking
+==========================================================================================
+           feature_set                  model    n  positives  negatives    auroc    auprc  balanced_accuracy  accuracy       f1  precision  sensitivity_recall  specificity   tn   fp   fn  tp
+           volume_only      logistic_balanced 3912       1247       2665 0.654779 0.421307           0.627670  0.604039 0.527312   0.425616            0.692863     0.562477 1499 1166  383 864
+       lesion_metadata      logistic_balanced 3912       1247       2665 0.649611 0.394899           0.639080  0.603016 0.542563   0.428771            0.738573     0.539587 1438 1227  326 921
+patient_aware_metadata      logistic_balanced 3912       1247       2665 0.649549 0.393266           0.631782  0.605573 0.532283   0.427875            0.704090     0.559475 1491 1174  369 878
+       lesion_metadata random_forest_balanced 3912       1247       2665 0.635045 0.399650           0.588092  0.617843 0.457744   0.417881            0.506014     0.670169 1786  879  616 631
+patient_aware_metadata random_forest_balanced 3912       1247       2665 0.620977 0.391762           0.593856  0.662321 0.433290   0.465867            0.404972     0.782739 2086  579  742 505
+           volume_only random_forest_balanced 3912       1247       2665 0.592396 0.390960           0.567679  0.600204 0.432511   0.394964            0.477947     0.657411 1752  913  651 596
+           volume_only         dummy_majority 3912       1247       2665 0.500000 0.318763           0.500000  0.681237 0.000000   0.000000            0.000000     1.000000 2665    0 1247   0
+       lesion_metadata         dummy_majority 3912       1247       2665 0.500000 0.318763           0.500000  0.681237 0.000000   0.000000            0.000000     1.000000 2665    0 1247   0
+patient_aware_metadata         dummy_majority 3912       1247       2665 0.500000 0.318763           0.500000  0.681237 0.000000   0.000000            0.000000     1.000000 2665    0 1247   0
+           volume_only       dummy_stratified 3912       1247       2665 0.497831 0.317830           0.497831  0.562883 0.317093   0.315831            0.318364     0.677298 1805  860  850 397
+       lesion_metadata       dummy_stratified 3912       1247       2665 0.497831 0.317830           0.497831  0.562883 0.317093   0.315831            0.318364     0.677298 1805  860  850 397
+patient_aware_metadata       dummy_stratified 3912       1247       2665 0.497831 0.317830           0.497831  0.562883 0.317093   0.315831            0.318364     0.677298 1805  860  850 397
+
+Saved files:
+<PROJECT_ROOT>/results/tables/metadata_baseline_binary_results.csv
+<PROJECT_ROOT>/results/tables/metadata_baseline_binary_oof_summary.csv
+<PROJECT_ROOT>/results/tables/metadata_baseline_binary_oof_predictions.csv
+==========================================================================================
+METADATA BASELINE COMPLETE
+==========================================================================================

@@ -1,0 +1,78 @@
+==============================================================================================================
+Frozen patient-level internal holdout validation
+==============================================================================================================
+
+Random seed: 20260729
+Test size: 0.30
+Development patients: 208
+Locked-test patients: 90
+
+Important wording:
+- This is a frozen patient-level internal holdout robustness analysis.
+- It is not external validation.
+- Because the cohort was already explored during method development, it should not be described as prospective/blinded validation.
+- From this point onward, the locked-test set should not be used for threshold or method tuning.
+
+Balance check:
+      split  n_patients  mixed_response_n  mixed_response_percent  incident_or_progression_n  incident_or_progression_percent  median_n_lesions  iqr_n_lesions  median_matched_relative_burden_change  median_lesion_change_std  median_monitoring_index
+development         208               108               51.923077                         70                        33.653846               8.0          17.00                              -0.500228                  0.435316                -0.919518
+locked_test          90                57               63.333333                         31                        34.444444               9.0          16.75                              -0.563127                  0.425575                -0.923357
+
+Monitoring state distribution by split:
+      split                 monitoring_state  n   percent
+development           mixed_regression_state 82 39.423077
+development        incident_new_lesion_state 39 18.750000
+development  matched_burden_regression_state 37 17.788462
+development matched_burden_progression_state 31 14.903846
+development              stable_burden_state 11  5.288462
+development               mixed_stable_state  8  3.846154
+locked_test           mixed_regression_state 35 38.888889
+locked_test        incident_new_lesion_state 17 18.888889
+locked_test  matched_burden_regression_state 16 17.777778
+locked_test matched_burden_progression_state 14 15.555556
+locked_test              stable_burden_state  4  4.444444
+locked_test               mixed_stable_state  4  4.444444
+
+Phenotype rates by split:
+      split                  metric  n_patients  n_cases  rate_percent  ci_low_percent  ci_high_percent
+development          mixed_response         208      108     51.923077       45.192308        58.653846
+development incident_or_progression         208       70     33.653846       27.403846        40.384615
+locked_test          mixed_response          90       57     63.333333       53.333333        73.333333
+locked_test incident_or_progression          90       31     34.444444       24.444444        44.444444
+
+Target-lesion-restricted vs whole-body discordance rates by split:
+      split                                   metric  n_valid_patients  n_cases  rate_percent  ci_low_percent  ci_high_percent
+development                         state_discordant               200      105     52.500000       45.500000        59.500000
+development hidden_wholebody_incident_or_progression               200       18      9.000000        5.000000        13.000000
+development          missed_wholebody_mixed_response               200       63     31.500000       25.487500        38.000000
+development                 missed_new_lesion_signal               200       39     19.500000       14.000000        25.000000
+development     missed_non_target_progression_signal               200       24     12.000000        7.500000        16.500000
+locked_test                         state_discordant                85       46     54.117647       43.529412        64.705882
+locked_test hidden_wholebody_incident_or_progression                85        7      8.235294        3.529412        14.117647
+locked_test          missed_wholebody_mixed_response                85       40     47.058824       36.470588        57.647059
+locked_test                 missed_new_lesion_signal                85       17     20.000000       11.764706        28.235294
+locked_test     missed_non_target_progression_signal                85        8      9.411765        3.529412        16.470588
+
+Locked-test target vs whole-body monitoring-state crosstab:
+wholebody_monitoring_state        incident_new_lesion_state  matched_burden_progression_state  matched_burden_regression_state  mixed_regression_state  mixed_stable_state  stable_burden_state
+target_monitoring_state                                                                                                                                                                        
+matched_burden_progression_state                         11                                12                                0                       1                   1                    0
+matched_burden_regression_state                           2                                 1                               15                      21                   2                    1
+mixed_regression_state                                    1                                 0                                0                      11                   0                    0
+mixed_stable_state                                        0                                 0                                0                       1                   0                    0
+stable_burden_state                                       3                                 0                                0                       0                   1                    1
+
+Locked-test target vs whole-body incident/progression crosstab:
+wholebody_incident_or_progression   0   1
+target_incident_or_progression           
+0.0                                53   7
+1.0                                 2  23
+
+Locked-test target vs whole-body mixed-response crosstab:
+wholebody_mixed_response   0   1
+target_mixed_response           
+0.0                       30  40
+1.0                        0  15
+
+Saved split: <PROJECT_ROOT>/results/validation/locked_holdout/26_locked_patient_holdout_split.csv
+==============================================================================================================

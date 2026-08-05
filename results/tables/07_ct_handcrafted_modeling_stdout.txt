@@ -1,0 +1,183 @@
+Training volume_only | logistic_l2_balanced
+Training volume_only | extra_trees_balanced
+Training volume_only | random_forest_balanced
+Training volume_only | hist_gradient_boosting
+Training intensity_only | logistic_l2_balanced
+Training intensity_only | extra_trees_balanced
+Training intensity_only | random_forest_balanced
+Training intensity_only | hist_gradient_boosting
+Training shape_only | logistic_l2_balanced
+Training shape_only | extra_trees_balanced
+Training shape_only | random_forest_balanced
+Training shape_only | hist_gradient_boosting
+Training ct_handcrafted | logistic_l2_balanced
+Training ct_handcrafted | extra_trees_balanced
+Training ct_handcrafted | random_forest_balanced
+Training ct_handcrafted | hist_gradient_boosting
+Training ct_plus_metadata | logistic_l2_balanced
+Training ct_plus_metadata | extra_trees_balanced
+Training ct_plus_metadata | random_forest_balanced
+Training ct_plus_metadata | hist_gradient_boosting
+Training ct_patient_aware_full | logistic_l2_balanced
+Training ct_patient_aware_full | extra_trees_balanced
+Training ct_patient_aware_full | random_forest_balanced
+Training ct_patient_aware_full | hist_gradient_boosting
+====================================================================================================
+Baseline CT handcrafted feature models
+====================================================================================================
+Rows: 3912
+Patients: 298
+Positive class: DISAPPEARING
+CPUs: 8
+
+Endpoint counts:
+fate_binary
+PERSISTENT_OR_MERGING    2665
+DISAPPEARING             1247
+
+Feature set sizes:
+  volume_only: numeric=1, categorical=0
+  intensity_only: numeric=31, categorical=0
+  shape_only: numeric=20, categorical=0
+  ct_handcrafted: numeric=52, categorical=0
+  ct_plus_metadata: numeric=55, categorical=2
+  ct_patient_aware_full: numeric=61, categorical=2
+
+----------------------------------------------------------------------------------------------------
+FEATURE SET: volume_only
+Numeric features (1): ['log_volume_bl']
+Categorical features (0): []
+
+logistic_l2_balanced | default_0.5: AUROC=0.6548 | AUPRC=0.4213 | BalancedAcc=0.6277 | F1=0.5273 | Sens=0.6929 | Spec=0.5625
+logistic_l2_balanced | train_tuned_threshold: AUROC=0.6548 | AUPRC=0.4213 | BalancedAcc=0.6220 | F1=0.5199 | Sens=0.6744 | Spec=0.5696
+
+extra_trees_balanced | default_0.5: AUROC=0.6041 | AUPRC=0.4091 | BalancedAcc=0.5725 | F1=0.4499 | Sens=0.5277 | Spec=0.6173
+extra_trees_balanced | train_tuned_threshold: AUROC=0.6041 | AUPRC=0.4091 | BalancedAcc=0.5762 | F1=0.4612 | Sens=0.5621 | Spec=0.5902
+
+random_forest_balanced | default_0.5: AUROC=0.5829 | AUPRC=0.3837 | BalancedAcc=0.5558 | F1=0.4077 | Sens=0.4306 | Spec=0.6811
+random_forest_balanced | train_tuned_threshold: AUROC=0.5829 | AUPRC=0.3837 | BalancedAcc=0.5598 | F1=0.4290 | Sens=0.4884 | Spec=0.6311
+
+hist_gradient_boosting | default_0.5: AUROC=0.6300 | AUPRC=0.3985 | BalancedAcc=0.6105 | F1=0.5093 | Sens=0.6680 | Spec=0.5531
+hist_gradient_boosting | train_tuned_threshold: AUROC=0.6300 | AUPRC=0.3985 | BalancedAcc=0.6091 | F1=0.5063 | Sens=0.6568 | Spec=0.5614
+
+----------------------------------------------------------------------------------------------------
+FEATURE SET: intensity_only
+Numeric features (31): ['hu_lesion_n', 'hu_lesion_mean', 'hu_lesion_std', 'hu_lesion_median', 'hu_lesion_min', 'hu_lesion_max', 'hu_lesion_p10', 'hu_lesion_p25', 'hu_lesion_p75', 'hu_lesion_p90', 'hu_lesion_iqr', 'hu_lesion_skew', 'hu_lesion_kurtosis', 'hu_lesion_entropy64', 'hu_ring_n', 'hu_ring_mean', 'hu_ring_std', 'hu_ring_median', 'hu_ring_min', 'hu_ring_max', 'hu_ring_p10', 'hu_ring_p25', 'hu_ring_p75', 'hu_ring_p90', 'hu_ring_iqr', 'hu_ring_skew', 'hu_ring_kurtosis', 'hu_ring_entropy64', 'hu_lesion_ring_mean_diff', 'hu_lesion_ring_median_diff', 'hu_lesion_ring_std_ratio']
+Categorical features (0): []
+
+logistic_l2_balanced | default_0.5: AUROC=0.6250 | AUPRC=0.3825 | BalancedAcc=0.5999 | F1=0.4942 | Sens=0.6295 | Spec=0.5704
+logistic_l2_balanced | train_tuned_threshold: AUROC=0.6250 | AUPRC=0.3825 | BalancedAcc=0.6042 | F1=0.5093 | Sens=0.7025 | Spec=0.5058
+
+extra_trees_balanced | default_0.5: AUROC=0.6232 | AUPRC=0.3987 | BalancedAcc=0.5635 | F1=0.3770 | Sens=0.3360 | Spec=0.7910
+extra_trees_balanced | train_tuned_threshold: AUROC=0.6232 | AUPRC=0.3987 | BalancedAcc=0.5552 | F1=0.3422 | Sens=0.2823 | Spec=0.8281
+
+random_forest_balanced | default_0.5: AUROC=0.6393 | AUPRC=0.4149 | BalancedAcc=0.5672 | F1=0.3740 | Sens=0.3224 | Spec=0.8120
+random_forest_balanced | train_tuned_threshold: AUROC=0.6393 | AUPRC=0.4149 | BalancedAcc=0.5782 | F1=0.4041 | Sens=0.3673 | Spec=0.7891
+
+hist_gradient_boosting | default_0.5: AUROC=0.6512 | AUPRC=0.4190 | BalancedAcc=0.6197 | F1=0.5036 | Sens=0.5854 | Spec=0.6540
+hist_gradient_boosting | train_tuned_threshold: AUROC=0.6512 | AUPRC=0.4190 | BalancedAcc=0.6115 | F1=0.4952 | Sens=0.5806 | Spec=0.6424
+
+----------------------------------------------------------------------------------------------------
+FEATURE SET: shape_only
+Numeric features (20): ['mask_voxel_count', 'mask_voxel_volume_mm3', 'mask_volume_mm3', 'mask_log_volume_mm3', 'bbox_x_mm', 'bbox_y_mm', 'bbox_z_mm', 'bbox_longest_mm', 'bbox_shortest_mm', 'bbox_middle_mm', 'bbox_volume_mm3', 'bbox_fill_ratio', 'pca_eig1', 'pca_eig2', 'pca_eig3', 'pca_elongation_1_2', 'pca_flatness_2_3', 'pca_anisotropy', 'shape_surface_voxel_approx', 'shape_surface_to_volume_voxel_ratio']
+Categorical features (0): []
+
+logistic_l2_balanced | default_0.5: AUROC=0.6155 | AUPRC=0.3746 | BalancedAcc=0.5967 | F1=0.4945 | Sens=0.6464 | Spec=0.5471
+logistic_l2_balanced | train_tuned_threshold: AUROC=0.6155 | AUPRC=0.3746 | BalancedAcc=0.5997 | F1=0.5032 | Sens=0.6856 | Spec=0.5137
+
+extra_trees_balanced | default_0.5: AUROC=0.5807 | AUPRC=0.3512 | BalancedAcc=0.5413 | F1=0.3645 | Sens=0.3504 | Spec=0.7321
+extra_trees_balanced | train_tuned_threshold: AUROC=0.5807 | AUPRC=0.3512 | BalancedAcc=0.5018 | F1=0.2087 | Sens=0.1540 | Spec=0.8495
+
+random_forest_balanced | default_0.5: AUROC=0.5705 | AUPRC=0.3444 | BalancedAcc=0.5147 | F1=0.3038 | Sens=0.2719 | Spec=0.7576
+random_forest_balanced | train_tuned_threshold: AUROC=0.5705 | AUPRC=0.3444 | BalancedAcc=0.5210 | F1=0.3227 | Sens=0.2975 | Spec=0.7445
+
+hist_gradient_boosting | default_0.5: AUROC=0.5486 | AUPRC=0.3366 | BalancedAcc=0.5316 | F1=0.4003 | Sens=0.4651 | Spec=0.5981
+hist_gradient_boosting | train_tuned_threshold: AUROC=0.5486 | AUPRC=0.3366 | BalancedAcc=0.5374 | F1=0.4043 | Sens=0.4643 | Spec=0.6105
+
+----------------------------------------------------------------------------------------------------
+FEATURE SET: ct_handcrafted
+Numeric features (52): ['log_volume_bl', 'mask_voxel_count', 'mask_voxel_volume_mm3', 'mask_volume_mm3', 'mask_log_volume_mm3', 'bbox_x_mm', 'bbox_y_mm', 'bbox_z_mm', 'bbox_longest_mm', 'bbox_shortest_mm', 'bbox_middle_mm', 'bbox_volume_mm3', 'bbox_fill_ratio', 'pca_eig1', 'pca_eig2', 'pca_eig3', 'pca_elongation_1_2', 'pca_flatness_2_3', 'pca_anisotropy', 'shape_surface_voxel_approx', 'shape_surface_to_volume_voxel_ratio', 'hu_lesion_n', 'hu_lesion_mean', 'hu_lesion_std', 'hu_lesion_median', 'hu_lesion_min', 'hu_lesion_max', 'hu_lesion_p10', 'hu_lesion_p25', 'hu_lesion_p75', 'hu_lesion_p90', 'hu_lesion_iqr', 'hu_lesion_skew', 'hu_lesion_kurtosis', 'hu_lesion_entropy64', 'hu_ring_n', 'hu_ring_mean', 'hu_ring_std', 'hu_ring_median', 'hu_ring_min', 'hu_ring_max', 'hu_ring_p10', 'hu_ring_p25', 'hu_ring_p75', 'hu_ring_p90', 'hu_ring_iqr', 'hu_ring_skew', 'hu_ring_kurtosis', 'hu_ring_entropy64', 'hu_lesion_ring_mean_diff', 'hu_lesion_ring_median_diff', 'hu_lesion_ring_std_ratio']
+Categorical features (0): []
+
+logistic_l2_balanced | default_0.5: AUROC=0.6097 | AUPRC=0.3726 | BalancedAcc=0.5838 | F1=0.4799 | Sens=0.6231 | Spec=0.5445
+logistic_l2_balanced | train_tuned_threshold: AUROC=0.6097 | AUPRC=0.3726 | BalancedAcc=0.5844 | F1=0.4786 | Sens=0.6135 | Spec=0.5553
+
+extra_trees_balanced | default_0.5: AUROC=0.6201 | AUPRC=0.3797 | BalancedAcc=0.5521 | F1=0.3589 | Sens=0.3192 | Spec=0.7850
+extra_trees_balanced | train_tuned_threshold: AUROC=0.6201 | AUPRC=0.3797 | BalancedAcc=0.5539 | F1=0.3597 | Sens=0.3176 | Spec=0.7902
+
+random_forest_balanced | default_0.5: AUROC=0.6190 | AUPRC=0.3845 | BalancedAcc=0.5558 | F1=0.3617 | Sens=0.3184 | Spec=0.7932
+random_forest_balanced | train_tuned_threshold: AUROC=0.6190 | AUPRC=0.3845 | BalancedAcc=0.5603 | F1=0.3795 | Sens=0.3480 | Spec=0.7726
+
+hist_gradient_boosting | default_0.5: AUROC=0.5963 | AUPRC=0.3678 | BalancedAcc=0.5653 | F1=0.4329 | Sens=0.4860 | Spec=0.6447
+hist_gradient_boosting | train_tuned_threshold: AUROC=0.5963 | AUPRC=0.3678 | BalancedAcc=0.5671 | F1=0.4285 | Sens=0.4659 | Spec=0.6683
+
+----------------------------------------------------------------------------------------------------
+FEATURE SET: ct_plus_metadata
+Numeric features (55): ['log_volume_bl', 'cog_bl_x', 'cog_bl_y', 'cog_bl_z', 'mask_voxel_count', 'mask_voxel_volume_mm3', 'mask_volume_mm3', 'mask_log_volume_mm3', 'bbox_x_mm', 'bbox_y_mm', 'bbox_z_mm', 'bbox_longest_mm', 'bbox_shortest_mm', 'bbox_middle_mm', 'bbox_volume_mm3', 'bbox_fill_ratio', 'pca_eig1', 'pca_eig2', 'pca_eig3', 'pca_elongation_1_2', 'pca_flatness_2_3', 'pca_anisotropy', 'shape_surface_voxel_approx', 'shape_surface_to_volume_voxel_ratio', 'hu_lesion_n', 'hu_lesion_mean', 'hu_lesion_std', 'hu_lesion_median', 'hu_lesion_min', 'hu_lesion_max', 'hu_lesion_p10', 'hu_lesion_p25', 'hu_lesion_p75', 'hu_lesion_p90', 'hu_lesion_iqr', 'hu_lesion_skew', 'hu_lesion_kurtosis', 'hu_lesion_entropy64', 'hu_ring_n', 'hu_ring_mean', 'hu_ring_std', 'hu_ring_median', 'hu_ring_min', 'hu_ring_max', 'hu_ring_p10', 'hu_ring_p25', 'hu_ring_p75', 'hu_ring_p90', 'hu_ring_iqr', 'hu_ring_skew', 'hu_ring_kurtosis', 'hu_ring_entropy64', 'hu_lesion_ring_mean_diff', 'hu_lesion_ring_median_diff', 'hu_lesion_ring_std_ratio']
+Categorical features (2): ['lesion_type', 'target_lesion']
+
+logistic_l2_balanced | default_0.5: AUROC=0.6295 | AUPRC=0.3787 | BalancedAcc=0.6156 | F1=0.5144 | Sens=0.6736 | Spec=0.5576
+logistic_l2_balanced | train_tuned_threshold: AUROC=0.6295 | AUPRC=0.3787 | BalancedAcc=0.6154 | F1=0.5131 | Sens=0.6664 | Spec=0.5644
+
+extra_trees_balanced | default_0.5: AUROC=0.6466 | AUPRC=0.3959 | BalancedAcc=0.5747 | F1=0.4101 | Sens=0.3913 | Spec=0.7580
+extra_trees_balanced | train_tuned_threshold: AUROC=0.6466 | AUPRC=0.3959 | BalancedAcc=0.5630 | F1=0.3805 | Sens=0.3448 | Spec=0.7812
+
+random_forest_balanced | default_0.5: AUROC=0.6274 | AUPRC=0.3896 | BalancedAcc=0.5552 | F1=0.3627 | Sens=0.3216 | Spec=0.7887
+random_forest_balanced | train_tuned_threshold: AUROC=0.6274 | AUPRC=0.3896 | BalancedAcc=0.5600 | F1=0.3875 | Sens=0.3673 | Spec=0.7527
+
+hist_gradient_boosting | default_0.5: AUROC=0.6078 | AUPRC=0.3710 | BalancedAcc=0.5721 | F1=0.4480 | Sens=0.5213 | Spec=0.6229
+hist_gradient_boosting | train_tuned_threshold: AUROC=0.6078 | AUPRC=0.3710 | BalancedAcc=0.5702 | F1=0.4358 | Sens=0.4820 | Spec=0.6585
+
+----------------------------------------------------------------------------------------------------
+FEATURE SET: ct_patient_aware_full
+Numeric features (61): ['log_volume_bl', 'cog_bl_x', 'cog_bl_y', 'cog_bl_z', 'patient_n_baseline_lesions', 'patient_total_baseline_volume', 'patient_median_baseline_volume', 'patient_max_baseline_volume', 'lesion_volume_fraction_of_patient', 'lesion_volume_rank_within_patient', 'mask_voxel_count', 'mask_voxel_volume_mm3', 'mask_volume_mm3', 'mask_log_volume_mm3', 'bbox_x_mm', 'bbox_y_mm', 'bbox_z_mm', 'bbox_longest_mm', 'bbox_shortest_mm', 'bbox_middle_mm', 'bbox_volume_mm3', 'bbox_fill_ratio', 'pca_eig1', 'pca_eig2', 'pca_eig3', 'pca_elongation_1_2', 'pca_flatness_2_3', 'pca_anisotropy', 'shape_surface_voxel_approx', 'shape_surface_to_volume_voxel_ratio', 'hu_lesion_n', 'hu_lesion_mean', 'hu_lesion_std', 'hu_lesion_median', 'hu_lesion_min', 'hu_lesion_max', 'hu_lesion_p10', 'hu_lesion_p25', 'hu_lesion_p75', 'hu_lesion_p90', 'hu_lesion_iqr', 'hu_lesion_skew', 'hu_lesion_kurtosis', 'hu_lesion_entropy64', 'hu_ring_n', 'hu_ring_mean', 'hu_ring_std', 'hu_ring_median', 'hu_ring_min', 'hu_ring_max', 'hu_ring_p10', 'hu_ring_p25', 'hu_ring_p75', 'hu_ring_p90', 'hu_ring_iqr', 'hu_ring_skew', 'hu_ring_kurtosis', 'hu_ring_entropy64', 'hu_lesion_ring_mean_diff', 'hu_lesion_ring_median_diff', 'hu_lesion_ring_std_ratio']
+Categorical features (2): ['lesion_type', 'target_lesion']
+
+logistic_l2_balanced | default_0.5: AUROC=0.6334 | AUPRC=0.3786 | BalancedAcc=0.6134 | F1=0.5103 | Sens=0.6584 | Spec=0.5685
+logistic_l2_balanced | train_tuned_threshold: AUROC=0.6334 | AUPRC=0.3786 | BalancedAcc=0.6036 | F1=0.4935 | Sens=0.6087 | Spec=0.5985
+
+extra_trees_balanced | default_0.5: AUROC=0.6431 | AUPRC=0.3884 | BalancedAcc=0.5469 | F1=0.3520 | Sens=0.3144 | Spec=0.7794
+extra_trees_balanced | train_tuned_threshold: AUROC=0.6431 | AUPRC=0.3884 | BalancedAcc=0.5302 | F1=0.2885 | Sens=0.2294 | Spec=0.8311
+
+random_forest_balanced | default_0.5: AUROC=0.6070 | AUPRC=0.3798 | BalancedAcc=0.5372 | F1=0.3200 | Sens=0.2702 | Spec=0.8041
+random_forest_balanced | train_tuned_threshold: AUROC=0.6070 | AUPRC=0.3798 | BalancedAcc=0.5373 | F1=0.3284 | Sens=0.2847 | Spec=0.7899
+
+hist_gradient_boosting | default_0.5: AUROC=0.5958 | AUPRC=0.3732 | BalancedAcc=0.5761 | F1=0.4378 | Sens=0.4715 | Spec=0.6807
+hist_gradient_boosting | train_tuned_threshold: AUROC=0.5958 | AUPRC=0.3732 | BalancedAcc=0.5775 | F1=0.4418 | Sens=0.4812 | Spec=0.6739
+
+====================================================================================================
+OOF ranking: train-tuned threshold
+====================================================================================================
+          feature_set                  model    n  positives  negatives    auroc    auprc  balanced_accuracy  accuracy       f1  precision  sensitivity_recall  specificity  threshold   tn   fp   fn  tp
+          volume_only   logistic_l2_balanced 3912       1247       2665 0.654779 0.421307           0.622012  0.603016 0.519938   0.423038            0.674419     0.569606      0.502 1518 1147  406 841
+       intensity_only hist_gradient_boosting 3912       1247       2665 0.651233 0.418979           0.611497  0.622699 0.495212   0.431723            0.580593     0.642402      0.494 1712  953  523 724
+     ct_plus_metadata   extra_trees_balanced 3912       1247       2665 0.646583 0.395871           0.563033  0.642127 0.380531   0.424482            0.344828     0.781238      0.514 2082  583  817 430
+ct_patient_aware_full   extra_trees_balanced 3912       1247       2665 0.643136 0.388373           0.530247  0.639315 0.288452   0.388587            0.229350     0.831144      0.545 2215  450  961 286
+       intensity_only random_forest_balanced 3912       1247       2665 0.639271 0.414904           0.578200  0.654652 0.404058   0.449020            0.367281     0.789118      0.479 2103  562  789 458
+ct_patient_aware_full   logistic_l2_balanced 3912       1247       2665 0.633415 0.378638           0.603580  0.601738 0.493498   0.414981            0.608661     0.598499      0.523 1595 1070  488 759
+          volume_only hist_gradient_boosting 3912       1247       2665 0.629991 0.398511           0.609064  0.591769 0.506337   0.411972            0.656776     0.561351      0.502 1496 1169  428 819
+     ct_plus_metadata   logistic_l2_balanced 3912       1247       2665 0.629537 0.378738           0.615376  0.596881 0.513121   0.417169            0.666399     0.564353      0.507 1504 1161  416 831
+     ct_plus_metadata random_forest_balanced 3912       1247       2665 0.627447 0.389556           0.560001  0.629857 0.387479   0.410027            0.367281     0.752720      0.476 2006  659  789 458
+       intensity_only   logistic_l2_balanced 3912       1247       2665 0.624996 0.382506           0.604151  0.568507 0.509302   0.399453            0.702486     0.505816      0.480 1348 1317  371 876
+       intensity_only   extra_trees_balanced 3912       1247       2665 0.623227 0.398687           0.555210  0.654141 0.342246   0.434568            0.282277     0.828143      0.536 2207  458  895 352
+       ct_handcrafted   extra_trees_balanced 3912       1247       2665 0.620139 0.379723           0.553903  0.639571 0.359673   0.414660            0.317562     0.790244      0.499 2106  559  851 396
+       ct_handcrafted random_forest_balanced 3912       1247       2665 0.619022 0.384529           0.560322  0.637270 0.379537   0.417308            0.348035     0.772608      0.487 2059  606  813 434
+           shape_only   logistic_l2_balanced 3912       1247       2665 0.615525 0.374593           0.599671  0.568507 0.503237   0.397490            0.685646     0.513696      0.481 1369 1296  392 855
+       ct_handcrafted   logistic_l2_balanced 3912       1247       2665 0.609709 0.372641           0.584410  0.573875 0.478574   0.392308            0.613472     0.555347      0.506 1480 1185  482 765
+     ct_plus_metadata hist_gradient_boosting 3912       1247       2665 0.607785 0.370962           0.570247  0.602249 0.435823   0.397750            0.481957     0.658537      0.533 1755  910  646 601
+ct_patient_aware_full random_forest_balanced 3912       1247       2665 0.606967 0.379844           0.537276  0.628834 0.328400   0.387978            0.284683     0.789869      0.488 2105  560  892 355
+          volume_only   extra_trees_balanced 3912       1247       2665 0.604147 0.409111           0.576197  0.581288 0.461184   0.390965            0.562149     0.590244      0.483 1573 1092  546 701
+       ct_handcrafted hist_gradient_boosting 3912       1247       2665 0.596251 0.367820           0.567105  0.603783 0.428466   0.396587            0.465918     0.668293      0.516 1781  884  666 581
+ct_patient_aware_full hist_gradient_boosting 3912       1247       2665 0.595820 0.373226           0.577538  0.612474 0.441826   0.408441            0.481155     0.673921      0.492 1796  869  647 600
+          volume_only random_forest_balanced 3912       1247       2665 0.582851 0.383720           0.559758  0.585634 0.429024   0.382538            0.488372     0.631144      0.454 1682  983  638 609
+           shape_only   extra_trees_balanced 3912       1247       2665 0.580673 0.351232           0.501750  0.627812 0.208696   0.323777            0.153970     0.849531      0.609 2264  401 1055 192
+           shape_only random_forest_balanced 3912       1247       2665 0.570498 0.344395           0.520990  0.601994 0.322749   0.352662            0.297514     0.744465      0.488 1984  681  876 371
+           shape_only hist_gradient_boosting 3912       1247       2665 0.548614 0.336629           0.537410  0.563906 0.404330   0.358071            0.464314     0.610507      0.502 1627 1038  668 579
+
+Saved files:
+<PROJECT_ROOT>/results/tables/ct_handcrafted_binary_results.csv
+<PROJECT_ROOT>/results/tables/ct_handcrafted_binary_oof_ranking.csv
+<PROJECT_ROOT>/results/tables/ct_handcrafted_binary_oof_predictions.csv
+====================================================================================================
+CT HANDCRAFTED MODELING COMPLETE
+====================================================================================================

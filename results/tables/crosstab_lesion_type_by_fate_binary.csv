@@ -1,0 +1,13 @@
+lesion_type,DISAPPEARING,PERSISTENT_OR_MERGING
+Adrenals,5,33
+CNS,0,2
+Heart,0,2
+Kidney,0,6
+Liver,141,354
+Lung,527,800
+Lymph node,124,776
+Others,80,104
+Skeleton,4,95
+Soft tissue / Skin,297,428
+Spleen,29,24
+unclear,40,41

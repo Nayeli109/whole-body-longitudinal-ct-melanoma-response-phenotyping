@@ -1,0 +1,91 @@
+========================================================================================================================
+HCUCH external technical validation
+========================================================================================================================
+
+Purpose:
+- Externally validate the automated RECIST-like measurement module using an independent public CT dataset.
+- Compare mask-derived axial diameters against RECIST-reported target-lesion measurements.
+- This is external technical validation, not external clinical validation of melanoma response.
+
+Dataset files:
+- Zenodo record JSON: <PROJECT_ROOT>/data/external/HCUCH_RECIST/zenodo_record_17788162.json
+- Zenodo manifest: <PROJECT_ROOT>/data/external/HCUCH_RECIST/zenodo_file_manifest.csv
+- RECIST measurements CSV: <PROJECT_ROOT>/data/external/HCUCH_RECIST/extracted/final-formatted/recist_measurements.csv
+- NIfTI files found: 116
+- Mask-like NIfTI files found: 58
+- Label JSON files found: 58
+
+Column mapping:
+{
+  "patient_col": "patient_id",
+  "series_uid_col": null,
+  "filename_col": "filename",
+  "foreground_col": "lesion_label_value",
+  "alias_col": "lesion_label_alias",
+  "diam_col": "recist_measurement_mm",
+  "date_col": "study_date",
+  "temporal_col": null,
+  "region_col": "region",
+  "subset_col": "subset",
+  "original_columns": [
+    "patient_id",
+    "subset",
+    "study_date",
+    "study_uuid",
+    "uuid",
+    "filename",
+    "region",
+    "final_3d_objects",
+    "lesion_label_value",
+    "lesion_label_alias",
+    "recist_measurement_mm",
+    "study_order"
+  ],
+  "normalized_columns": [
+    "patient_id",
+    "subset",
+    "study_date",
+    "study_uuid",
+    "uuid",
+    "filename",
+    "region",
+    "final_3d_objects",
+    "lesion_label_value",
+    "lesion_label_alias",
+    "recist_measurement_mm",
+    "study_order"
+  ]
+}
+
+Measurement extraction status:
+status
+ok    82
+
+Primary measurement metrics:
+     dataset  n_recist_rows  n_successful_pairs  success_rate_percent   mae_mm  mae_ci_low_mm  mae_ci_high_mm  median_absolute_error_mm  median_absolute_error_ci_low_mm  median_absolute_error_ci_high_mm   rmse_mm  mean_bias_mm  mean_bias_ci_low_mm  mean_bias_ci_high_mm  bland_altman_loa_low_mm  bland_altman_loa_high_mm  pearson_r    pearson_p  spearman_rho   spearman_p
+HCUCH_RECIST             82                  82                 100.0 7.349165       5.728898         9.15268                  4.419601                         2.917123                          6.540384 10.871811      6.963374             5.273166              8.845658                -9.501591                  23.42834   0.941727 1.320248e-39      0.933634 2.045491e-37
+
+Longitudinal target-lesion change concordance, if repeated target aliases were available:
+- n_consecutive_target_steps: 50
+- Spearman rho for relative change: 0.698720950020614
+- Spearman p-value for relative change: 1.6759030238074288e-08
+- Direction concordance using decrease>=30%, increase>=20%, otherwise stable: 0.8
+
+External target-vs-all-lesion burden sanity check:
+- Series-level Spearman rho between target RECIST diameter sum and all-lesion volume: 0.5465255771829038
+- p-value: 9.070835913867442e-06
+- Series-level Spearman rho between target automated diameter sum and all-lesion volume: 0.5645129115916308
+- p-value: 3.9207571954303584e-06
+
+Output files:
+- Per-target validation table: <PROJECT_ROOT>/results/external_validation/hcuch_recist/28_hcuch_recist_measurement_external_validation.csv
+- Measurement metrics: <PROJECT_ROOT>/results/external_validation/hcuch_recist/28_hcuch_recist_measurement_metrics.csv
+- Longitudinal change concordance: <PROJECT_ROOT>/results/external_validation/hcuch_recist/28_hcuch_recist_longitudinal_change_concordance.csv
+- All-lesion burden by series: <PROJECT_ROOT>/results/external_validation/hcuch_recist/28_hcuch_all_lesion_burden_by_series.csv
+- Target-vs-all-lesion burden by series: <PROJECT_ROOT>/results/external_validation/hcuch_recist/28_hcuch_target_vs_all_lesion_burden_by_series.csv
+
+Manuscript-safe wording:
+- External technical validation was performed on the HCUCH RECIST/Segmentation dataset.
+- The automated mask-derived axial diameter module was compared against reported RECIST 1.1 target-lesion measurements.
+- This validation supports the measurement component of the RECIST-like surrogate; it does not constitute independent validation of melanoma treatment response.
+========================================================================================================================

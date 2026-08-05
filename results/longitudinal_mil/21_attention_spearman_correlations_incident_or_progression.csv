@@ -1,0 +1,6 @@
+endpoint,variable,n,spearman_rho,p_value
+incident_or_progression,abs_delta_log_volume,4439,0.15391501863140136,6.1334975376196855e-25
+incident_or_progression,delta_log_volume,4439,-0.09908307023593366,3.6925649146014714e-11
+incident_or_progression,relative_volume_change,3912,-0.2168044720240963,7.770174991119938e-43
+incident_or_progression,volume_bl_state,4439,0.11528947580398269,1.3105297655759948e-14
+incident_or_progression,volume_fu_state,4439,-0.002738084182018853,0.8552876036665336

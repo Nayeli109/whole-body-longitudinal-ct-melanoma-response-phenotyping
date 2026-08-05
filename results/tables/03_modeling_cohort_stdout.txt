@@ -1,0 +1,82 @@
+==========================================================================================
+Modeling cohort and patient-level split preparation
+==========================================================================================
+Input metadata: <PROJECT_ROOT>/results/audit/all_lesion_metadata_combined.csv
+Raw rows: 4638
+Raw patients: 300
+
+Clean cohort:
+  Criteria: use_for_challenge == True and linking_unclear == False
+  Rows: 4439
+  Patients: 298
+
+Clean topology_class:
+topology_class
+UNCHANGED         2499
+DISAPPEARING      1247
+NEWLYAPPEARING     527
+MERGING            166
+
+------------------------------------------------------------------------------------------
+Baseline-lesion modeling cohort:
+  Included topology_class: DISAPPEARING, UNCHANGED, MERGING
+  Excluded topology_class: NEWLYAPPEARING
+  Rows: 3912
+  Patients: 298
+
+Baseline cohort topology_class:
+topology_class
+UNCHANGED       2499
+DISAPPEARING    1247
+MERGING          166
+
+Primary binary endpoint:
+fate_binary
+PERSISTENT_OR_MERGING    2665
+DISAPPEARING             1247
+
+Secondary three-class endpoint:
+fate_3class
+UNCHANGED       2499
+DISAPPEARING    1247
+MERGING          166
+
+------------------------------------------------------------------------------------------
+Patient-level cross-validation:
+StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=2026)
+
+Fold summary:
+ fold_binary_group5  n_lesions  n_patients  disappearing  persistent_or_merging  disappearing_fraction
+                  0        924          69           332                    592               0.359307
+                  1        808          62           273                    535               0.337871
+                  2        749          56           239                    510               0.319092
+                  3        825          64           191                    634               0.231515
+                  4        606          47           212                    394               0.349835
+
+------------------------------------------------------------------------------------------
+Lesion type by primary binary endpoint:
+fate_binary         DISAPPEARING  PERSISTENT_OR_MERGING
+lesion_type                                            
+Adrenals                       5                     33
+CNS                            0                      2
+Heart                          0                      2
+Kidney                         0                      6
+Liver                        141                    354
+Lung                         527                    800
+Lymph node                   124                    776
+Others                        80                    104
+Skeleton                       4                     95
+Soft tissue / Skin           297                    428
+Spleen                        29                     24
+unclear                       40                     41
+
+------------------------------------------------------------------------------------------
+Saved files:
+<PROJECT_ROOT>/results/tables/modeling_cohort_baseline_lesions_no_folds.csv
+<PROJECT_ROOT>/results/tables/modeling_cohort_baseline_lesions_with_folds.csv
+<PROJECT_ROOT>/results/tables/fold_summary_binary_group5.csv
+<PROJECT_ROOT>/results/tables/crosstab_lesion_type_by_fate_binary.csv
+
+==========================================================================================
+COHORT PREPARATION COMPLETE
+==========================================================================================

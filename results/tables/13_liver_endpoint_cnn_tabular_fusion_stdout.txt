@@ -1,0 +1,54 @@
+Liver endpoint: volume_only | logistic_balanced
+Liver endpoint: volume_only | extra_trees
+Liver endpoint: volume_only | hist_gradient_boosting
+Liver endpoint: metadata_patient | logistic_balanced
+Liver endpoint: metadata_patient | extra_trees
+Liver endpoint: metadata_patient | hist_gradient_boosting
+Liver endpoint: ct_intensity_metadata | logistic_balanced
+Liver endpoint: ct_intensity_metadata | extra_trees
+Liver endpoint: ct_intensity_metadata | hist_gradient_boosting
+Liver endpoint: ct_shape_intensity_full | logistic_balanced
+Liver endpoint: ct_shape_intensity_full | extra_trees
+Liver endpoint: ct_shape_intensity_full | hist_gradient_boosting
+====================================================================================================
+Liver-only endpoint: CNN + tabular fusion
+====================================================================================================
+Endpoint: Liver DISAPPEARING vs UNCHANGED
+Rows: 485
+Patients: 90
+
+Class counts:
+topology_class
+UNCHANGED       344
+DISAPPEARING    141
+
+Top results:
+   auroc    auprc  balanced_accuracy  accuracy       f1  precision  sensitivity  specificity  tn  fp  fn  tp                     source             feature_set                                  model  weight_cnn
+0.709539 0.441408           0.673852  0.641237 0.549223   0.432653     0.751773     0.595930 205 139  35 106               tabular_only             volume_only                      logistic_balanced       0.000
+0.709539 0.441408           0.673852  0.641237 0.549223   0.432653     0.751773     0.595930 205 139  35 106 late_fusion_train_weighted             volume_only      logistic_balanced_plus_small3dcnn       0.000
+0.708962 0.530644           0.678284  0.748454 0.541353   0.576000     0.510638     0.845930 291  53  69  72               tabular_only        metadata_patient                 hist_gradient_boosting       0.000
+0.701550 0.500571           0.656946  0.709278 0.515464   0.500000     0.531915     0.781977 269  75  66  75 late_fusion_train_weighted        metadata_patient hist_gradient_boosting_plus_small3dcnn       0.620
+0.698324 0.493213           0.655729  0.740206 0.503937   0.566372     0.453901     0.857558 295  49  77  64               tabular_only   ct_intensity_metadata                 hist_gradient_boosting       0.000
+0.695994 0.509847           0.668636  0.752577 0.523810   0.594595     0.468085     0.869186 299  45  75  66               tabular_only ct_shape_intensity_full                 hist_gradient_boosting       0.000
+0.693469 0.482146           0.650080  0.663918 0.516320   0.443878     0.617021     0.683140 235 109  54  87 late_fusion_train_weighted             volume_only            extra_trees_plus_small3dcnn       0.436
+0.688139 0.493357           0.648452  0.655670 0.515942   0.436275     0.631206     0.665698 229 115  52  89               tabular_only             volume_only                            extra_trees       0.000
+0.686005 0.440656           0.642349  0.661856 0.506024   0.439791     0.595745     0.688953 237 107  57  84 late_fusion_train_weighted             volume_only hist_gradient_boosting_plus_small3dcnn       0.682
+0.681449 0.465927           0.667120  0.723711 0.528169   0.524476     0.531915     0.802326 276  68  66  75 late_fusion_train_weighted   ct_intensity_metadata hist_gradient_boosting_plus_small3dcnn       0.600
+0.677655 0.401618           0.642060  0.676289 0.501587   0.454023     0.560284     0.723837 249  95  62  79 late_fusion_train_weighted ct_shape_intensity_full            extra_trees_plus_small3dcnn       0.998
+0.677552 0.401403           0.642060  0.676289 0.501587   0.454023     0.560284     0.723837 249  95  62  79                   cnn_only           patch_ct_mask                 small3dcnn_general_oof       1.000
+0.677552 0.401403           0.642060  0.676289 0.501587   0.454023     0.560284     0.723837 249  95  62  79 late_fusion_train_weighted        metadata_patient      logistic_balanced_plus_small3dcnn       1.000
+0.677552 0.401403           0.642060  0.676289 0.501587   0.454023     0.560284     0.723837 249  95  62  79 late_fusion_train_weighted   ct_intensity_metadata      logistic_balanced_plus_small3dcnn       1.000
+0.677552 0.401403           0.642060  0.676289 0.501587   0.454023     0.560284     0.723837 249  95  62  79 late_fusion_train_weighted ct_shape_intensity_full      logistic_balanced_plus_small3dcnn       1.000
+0.672872 0.396757           0.644967  0.680412 0.504792   0.459302     0.560284     0.729651 251  93  62  79 late_fusion_train_weighted   ct_intensity_metadata            extra_trees_plus_small3dcnn       0.982
+0.670275 0.468104           0.657121  0.715464 0.514085   0.510490     0.517730     0.796512 274  70  68  73 late_fusion_train_weighted ct_shape_intensity_full hist_gradient_boosting_plus_small3dcnn       0.590
+0.666316 0.426821           0.609393  0.680412 0.444444   0.449275     0.439716     0.779070 268  76  79  62 late_fusion_train_weighted        metadata_patient            extra_trees_plus_small3dcnn       0.722
+0.664863 0.448595           0.631474  0.622680 0.501362   0.407080     0.652482     0.610465 210 134  49  92               tabular_only             volume_only                 hist_gradient_boosting       0.000
+0.645576 0.433601           0.593817  0.696907 0.400000   0.471154     0.347518     0.840116 289  55  92  49               tabular_only        metadata_patient                            extra_trees       0.000
+0.599641 0.347823           0.496794  0.645361 0.188679   0.281690     0.141844     0.851744 293  51 121  20               tabular_only ct_shape_intensity_full                            extra_trees       0.000
+0.563376 0.320311           0.542646  0.564948 0.395415   0.331731     0.489362     0.595930 205 139  72  69               tabular_only        metadata_patient                      logistic_balanced       0.000
+0.557686 0.362984           0.529410  0.688660 0.217617   0.403846     0.148936     0.909884 313  31 120  21               tabular_only   ct_intensity_metadata                            extra_trees       0.000
+0.495794 0.279618           0.489980  0.552577 0.306709   0.279070     0.340426     0.639535 220 124  93  48               tabular_only   ct_intensity_metadata                      logistic_balanced       0.000
+0.457364 0.257193           0.451262  0.515464 0.263323   0.235955     0.297872     0.604651 208 136  99  42               tabular_only ct_shape_intensity_full                      logistic_balanced       0.000
+
+Saved: <PROJECT_ROOT>/results/tables/13_liver_endpoint_cnn_tabular_fusion_results.csv
+====================================================================================================
