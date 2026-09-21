@@ -1,0 +1,27 @@
+Definitional vs empirical discordance decomposition
+========================================================================
+
+Definition:
+The new-lesion component is structurally guaranteed because NEWLYAPPEARING lesions are absent at baseline and therefore cannot belong to the baseline-defined target subset.
+
+[FULL]
+N = 285
+Total state discordance: 151/285 = 0.529825
+Structural new-lesion component: 56/285 = 0.196491
+Empirical non-new-lesion discordance: 95/285 = 0.333333
+Structural fraction of all discordant patients: 0.370861
+
+[DEVELOPMENT]
+N = 200
+Total state discordance: 105/200 = 0.525000
+Structural new-lesion component: 39/200 = 0.195000
+Empirical non-new-lesion discordance: 66/200 = 0.330000
+Structural fraction of all discordant patients: 0.371429
+
+[LOCKED_TEST]
+N = 85
+Total state discordance: 46/85 = 0.541176
+Structural new-lesion component: 17/85 = 0.200000
+Empirical non-new-lesion discordance: 29/85 = 0.341176
+Structural fraction of all discordant patients: 0.369565
+

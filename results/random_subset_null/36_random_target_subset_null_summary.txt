@@ -1,0 +1,70 @@
+Random target-subset null control
+========================================================================
+
+Permutations: 10000
+Seed: 20260921
+Target-evaluable patients: 285
+
+Null construction:
+For each patient, exactly the observed number k_i of target lesions was sampled without replacement from lesions observable at baseline. NEWLYAPPEARING lesions were therefore ineligible by construction.
+
+Interpretation:
+The null isolates lesion-subset cardinality from the identity of the lesions selected as targets.
+
+[FULL]
+state_discordance_rate
+  observed: 0.529825
+  null mean: 0.536366
+  null median: 0.536842
+  95% null interval: 0.501754 to 0.571930
+  observed - null mean: -0.006541
+  empirical directional p: 0.672133
+  extreme permutations: 6721/10000
+
+information_retention_ratio
+  observed: 0.341934
+  null mean: 0.298178
+  null median: 0.297835
+  95% null interval: 0.254819 to 0.342665
+  observed - null mean: 0.043756
+  empirical directional p: 0.972503
+  extreme permutations: 9725/10000
+
+[DEVELOPMENT]
+state_discordance_rate
+  observed: 0.525000
+  null mean: 0.543063
+  null median: 0.545000
+  95% null interval: 0.500000 to 0.590000
+  observed - null mean: -0.018062
+  empirical directional p: 0.816018
+  extreme permutations: 8160/10000
+
+information_retention_ratio
+  observed: 0.356599
+  null mean: 0.323638
+  null median: 0.323330
+  95% null interval: 0.270111 to 0.379078
+  observed - null mean: 0.032961
+  empirical directional p: 0.878612
+  extreme permutations: 8786/10000
+
+[LOCKED_TEST]
+state_discordance_rate
+  observed: 0.541176
+  null mean: 0.520609
+  null median: 0.517647
+  95% null interval: 0.458824 to 0.576471
+  observed - null mean: 0.020567
+  empirical directional p: 0.321368
+  extreme permutations: 3213/10000
+
+information_retention_ratio
+  observed: 0.361742
+  null mean: 0.317488
+  null median: 0.316575
+  95% null interval: 0.245038 to 0.395728
+  observed - null mean: 0.044254
+  empirical directional p: 0.868113
+  extreme permutations: 8681/10000
+

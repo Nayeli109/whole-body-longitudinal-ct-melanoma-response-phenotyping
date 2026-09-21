@@ -1,0 +1,4 @@
+rule,n,positive_n,accuracy,balanced_accuracy,binary_score_auroc,sensitivity,specificity,tp,tn,fp,fn,exact_match_n,mismatch_n
+mixed_presence_rule,298,165,1.0,1.0,1.0,1.0,1.0,165,133,0,0,298,0
+incident_new_only_rule,298,101,0.8489932885906041,0.7772277227722773,0.7772277227722773,0.5544554455445545,1.0,56,197,0,45,253,45
+incident_feature_rule,298,101,0.9865771812080537,0.9898477157360406,0.9898477157360406,1.0,0.9796954314720813,101,193,4,0,294,4

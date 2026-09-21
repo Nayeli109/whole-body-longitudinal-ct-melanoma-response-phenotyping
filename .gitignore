@@ -57,3 +57,33 @@ slurm-*.out
 *.out
 *.err
 .DS_Store
+
+# Manuscript / editorial drafts
+/manuscript/
+/paper/
+/preprint/
+/submission/
+/submission_drafts/
+/drafts/
+
+/main.tex
+/manuscript*.tex
+/paper*.tex
+/preprint*.tex
+
+/manuscript*.pdf
+/paper*.pdf
+/preprint*.pdf
+
+# LaTeX temporary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+
+# Local revision backups
+README_before_revision*.md
+*~

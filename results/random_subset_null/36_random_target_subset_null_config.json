@@ -1,0 +1,21 @@
+{
+  "analysis": "patient-conditioned random target-subset null control",
+  "source_lesion_matrix": "results/longitudinal/17_longitudinal_lesion_response_matrix.csv",
+  "wholebody_state_source": "results/longitudinal_mil/22_patient_burden_trajectory_monitoring.csv",
+  "master_patient_file": "results/validation/locked_holdout/26_target_discordance_with_locked_split.csv",
+  "eligible_pool_definition": "baseline_present == True",
+  "eligibility_identity_verified": "baseline_present == True is exactly equivalent to topology_class != NEWLYAPPEARING",
+  "n_lesion_rows": 4439,
+  "n_patients_total": 298,
+  "n_target_evaluable_patients": 285,
+  "n_permutations": 10000,
+  "seed": 20260921,
+  "sampling": "within each patient, sample without replacement exactly k_i lesions from the baseline-observable pool, where k_i equals the patient's observed number of target lesions",
+  "primary_statistic_1": "state discordance D^(b)",
+  "primary_statistic_2": "information retention R_info^(b) = I(T^(b);W)/H(W)",
+  "discordance_empirical_p": "(1 + number of null D >= observed D) / (B + 1)",
+  "retention_empirical_p": "(1 + number of null R_info <= observed R_info) / (B + 1)",
+  "entropy_log_base": 2,
+  "null_interval": "2.5th to 97.5th percentiles of the permutation distribution; this is a null interval, not a confidence interval",
+  "interpretation_guardrail": "This control tests whether the observed target-lesion selection loses more whole-body state information than uniformly random baseline-observable lesion subsets of identical patient-specific cardinality. It does not establish clinical superiority of whole-body assessment."
+}

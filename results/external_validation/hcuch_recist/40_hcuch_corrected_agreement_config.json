@@ -1,0 +1,29 @@
+{
+  "analysis": "Corrected HCUCH technical measurement agreement audit",
+  "reference_measurement": "recist_reported_mm",
+  "corrected_automated_measurement": "auto_recist_like_corrected_mm",
+  "phenotype_rule": {
+    "adenopathy_like": "label_description begins with 'n,'",
+    "tumor_like": "label_description begins with 'm,' or 't,'"
+  },
+  "axis_rule": {
+    "adenopathy_like": "auto_minor_axis_mm",
+    "tumor_like": "auto_major_axis_mm"
+  },
+  "lin_ccc_variance_convention": "sample variance/covariance, ddof=1",
+  "icc_model": "single-measure absolute-agreement ICC using McGraw-Wong ICC(A,1) mean-square formulation",
+  "icc_uncertainty": "percentile 95% patient-cluster bootstrap; no independence-based analytic ICC CI",
+  "bootstrap_replicates": 5000,
+  "seeds": {
+    "full": 20260921,
+    "tumor_like": 20260922,
+    "adenopathy_like": 20260923
+  },
+  "heteroscedasticity_primary_diagnostics": [
+    "Spearman(|error|, reference diameter)",
+    "Spearman(|error|, pair mean diameter)"
+  ],
+  "proportional_bias_diagnostic": "Spearman(signed error, pair mean diameter)",
+  "adenopathy_guardrail": "Adenopathy stratum contains only 5 patient clusters; subgroup agreement and bootstrap intervals are exploratory.",
+  "validation_guardrail": "Technical measurement agreement only; not independent clinical validation of melanoma response."
+}

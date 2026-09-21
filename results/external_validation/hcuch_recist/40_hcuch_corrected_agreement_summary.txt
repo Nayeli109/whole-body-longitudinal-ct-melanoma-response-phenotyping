@@ -1,0 +1,61 @@
+Corrected HCUCH technical measurement agreement audit
+==============================================================================
+
+Corrected lesion-axis rule:
+- n,* labels -> minor axis (adenopathy-like)
+- m,* or t,* labels -> major axis (tumor-like)
+
+IMPORTANT:
+The adenopathy subgroup contains 23 measurements from only 5 patient clusters. Subgroup intervals are exploratory.
+
+[FULL]
+N measurements: 82
+N patients: 18
+lin_ccc: 0.905115 [cluster-bootstrap 95% CI 0.774097, 0.951623; valid B=5000]
+icc_absolute_agreement_single: 0.906071 [cluster-bootstrap 95% CI 0.776263, 0.952089; valid B=5000]
+pearson_r: 0.917391 [cluster-bootstrap 95% CI 0.795452, 0.965032; valid B=5000]
+spearman_rho: 0.959810 [cluster-bootstrap 95% CI 0.869214, 0.977593; valid B=5000]
+mean_bias_mm: 2.677608 [cluster-bootstrap 95% CI -0.126086, 5.730381; valid B=5000]
+mae_mm: 5.408850 [cluster-bootstrap 95% CI 3.386949, 8.243652; valid B=5000]
+median_absolute_error_mm: 2.343702 [cluster-bootstrap 95% CI 1.283877, 4.640387; valid B=5000]
+rmse_mm: 8.999538 [cluster-bootstrap 95% CI 6.094642, 12.244440; valid B=5000]
+bland_altman_loa_low_mm: -14.266303 [cluster-bootstrap 95% CI -20.672109, -8.641420; valid B=5000]
+bland_altman_loa_high_mm: 19.621519 [cluster-bootstrap 95% CI 12.826615, 26.725361; valid B=5000]
+rho_abs_error_vs_reference: 0.681797 [cluster-bootstrap 95% CI 0.500865, 0.745674; valid B=5000]
+rho_abs_error_vs_pair_mean: 0.723272 [cluster-bootstrap 95% CI 0.567568, 0.791425; valid B=5000]
+rho_signed_error_vs_pair_mean: 0.401400 [cluster-bootstrap 95% CI 0.008412, 0.655608; valid B=5000]
+
+[TUMOR_LIKE]
+N measurements: 59
+N patients: 14
+lin_ccc: 0.909167 [cluster-bootstrap 95% CI 0.745811, 0.960896; valid B=5000]
+icc_absolute_agreement_single: 0.910123 [cluster-bootstrap 95% CI 0.747948, 0.961376; valid B=5000]
+pearson_r: 0.949925 [cluster-bootstrap 95% CI 0.881666, 0.979309; valid B=5000]
+spearman_rho: 0.969340 [cluster-bootstrap 95% CI 0.891918, 0.980686; valid B=5000]
+mean_bias_mm: 5.107002 [cluster-bootstrap 95% CI 2.417972, 8.236723; valid B=5000]
+mae_mm: 5.643186 [cluster-bootstrap 95% CI 3.191584, 8.519863; valid B=5000]
+median_absolute_error_mm: 2.747908 [cluster-bootstrap 95% CI 1.455559, 5.325507; valid B=5000]
+rmse_mm: 9.005759 [cluster-bootstrap 95% CI 5.342999, 12.416876; valid B=5000]
+bland_altman_loa_low_mm: -9.556484 [cluster-bootstrap 95% CI -13.026376, -5.784512; valid B=5000]
+bland_altman_loa_high_mm: 19.770487 [cluster-bootstrap 95% CI 11.739768, 26.895014; valid B=5000]
+rho_abs_error_vs_reference: 0.598699 [cluster-bootstrap 95% CI 0.318670, 0.705137; valid B=5000]
+rho_abs_error_vs_pair_mean: 0.679486 [cluster-bootstrap 95% CI 0.467691, 0.774824; valid B=5000]
+rho_signed_error_vs_pair_mean: 0.606546 [cluster-bootstrap 95% CI 0.377678, 0.754592; valid B=5000]
+
+[ADENOPATHY_LIKE]
+N measurements: 23
+N patients: 5
+lin_ccc: 0.867211 [cluster-bootstrap 95% CI 0.658059, 0.948287; valid B=5000]
+icc_absolute_agreement_single: 0.871484 [cluster-bootstrap 95% CI 0.670775, 0.949861; valid B=5000]
+pearson_r: 0.947232 [cluster-bootstrap 95% CI 0.893849, 0.987405; valid B=4999]
+spearman_rho: 0.934819 [cluster-bootstrap 95% CI 0.804177, 0.991889; valid B=4999]
+mean_bias_mm: -3.554314 [cluster-bootstrap 95% CI -10.295230, -0.463723; valid B=5000]
+mae_mm: 4.807729 [cluster-bootstrap 95% CI 1.939577, 11.251958; valid B=5000]
+median_absolute_error_mm: 1.390132 [cluster-bootstrap 95% CI 0.321587, 8.466324; valid B=5000]
+rmse_mm: 8.983558 [cluster-bootstrap 95% CI 3.749060, 17.280665; valid B=5000]
+bland_altman_loa_low_mm: -20.088782 [cluster-bootstrap 95% CI -38.740917, -8.108205; valid B=5000]
+bland_altman_loa_high_mm: 12.980154 [cluster-bootstrap 95% CI 5.603459, 19.139637; valid B=5000]
+rho_abs_error_vs_reference: 0.718786 [cluster-bootstrap 95% CI 0.210385, 0.908817; valid B=4999]
+rho_abs_error_vs_pair_mean: 0.706522 [cluster-bootstrap 95% CI 0.402988, 0.906627; valid B=4999]
+rho_signed_error_vs_pair_mean: -0.478261 [cluster-bootstrap 95% CI -0.723022, 0.443137; valid B=4999]
+

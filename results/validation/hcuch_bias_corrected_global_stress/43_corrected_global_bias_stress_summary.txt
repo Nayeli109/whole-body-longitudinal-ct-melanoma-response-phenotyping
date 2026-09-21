@@ -1,0 +1,85 @@
+Corrected HCUCH global additive-bias stress-test audit
+============================================================================
+
+HCUCH error definition: automated - reference
+Mean bias: +2.677608 mm
+Bland-Altman LoA: -14.266303 to 19.621519 mm
+Patient-cluster bootstrap bias replicates: 5000
+
+Primary sensitivity transformation:
+d* = max(d_auto - bias, 0) for mask_axial_diameter measurements only.
+Structural zeros and volume-derived fallback diameters are left unchanged.
+Originally selected lesion identities remain fixed.
+
+[FULL | with_new]
+Original evaluable: 285
+Corrected evaluable: 285
+Became not evaluable: 0
+Class changed: 9/298
+Original discordance rate: 0.596491
+Corrected discordance rate: 0.585965
+Difference: -0.010526
+Common-evaluable discordance difference: -0.010526
+BL selected mask diameters clipped to zero: 0
+FU selected mask diameters clipped to zero: 4
+
+[FULL | target_only]
+Original evaluable: 285
+Corrected evaluable: 285
+Became not evaluable: 0
+Class changed: 10/298
+Original discordance rate: 0.680702
+Corrected discordance rate: 0.666667
+Difference: -0.014035
+Common-evaluable discordance difference: -0.014035
+BL selected mask diameters clipped to zero: 0
+FU selected mask diameters clipped to zero: 4
+
+[DEVELOPMENT | with_new]
+Original evaluable: 200
+Corrected evaluable: 200
+Became not evaluable: 0
+Class changed: 4/208
+Original discordance rate: 0.615000
+Corrected discordance rate: 0.605000
+Difference: -0.010000
+Common-evaluable discordance difference: -0.010000
+BL selected mask diameters clipped to zero: 0
+FU selected mask diameters clipped to zero: 1
+
+[DEVELOPMENT | target_only]
+Original evaluable: 200
+Corrected evaluable: 200
+Became not evaluable: 0
+Class changed: 5/208
+Original discordance rate: 0.675000
+Corrected discordance rate: 0.660000
+Difference: -0.015000
+Common-evaluable discordance difference: -0.015000
+BL selected mask diameters clipped to zero: 0
+FU selected mask diameters clipped to zero: 1
+
+[LOCKED_TEST | with_new]
+Original evaluable: 85
+Corrected evaluable: 85
+Became not evaluable: 0
+Class changed: 5/90
+Original discordance rate: 0.552941
+Corrected discordance rate: 0.541176
+Difference: -0.011765
+Common-evaluable discordance difference: -0.011765
+BL selected mask diameters clipped to zero: 0
+FU selected mask diameters clipped to zero: 3
+
+[LOCKED_TEST | target_only]
+Original evaluable: 85
+Corrected evaluable: 85
+Became not evaluable: 0
+Class changed: 5/90
+Original discordance rate: 0.694118
+Corrected discordance rate: 0.682353
+Difference: -0.011765
+Common-evaluable discordance difference: -0.011765
+BL selected mask diameters clipped to zero: 0
+FU selected mask diameters clipped to zero: 3
+

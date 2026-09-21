@@ -1,0 +1,12 @@
+{
+  "hcuch_automated_support_mm": [
+    8.836779035523932,
+    92.78688619627236
+  ],
+  "hcuch_mean_bias_mm": 2.67760799677764,
+  "bootstrap_replicates": 5000,
+  "selection_mode": "annotated_target_capped",
+  "target_selection_fixed": true,
+  "correction_rule": "For mask_axial_diameter measurements only, subtract the HCUCH bias if the original automated diameter lies within the empirical HCUCH automated measurement range; otherwise leave unchanged.",
+  "guardrail": "This support-restricted analysis avoids extrapolating the HCUCH additive bias outside the external measurement range."
+}

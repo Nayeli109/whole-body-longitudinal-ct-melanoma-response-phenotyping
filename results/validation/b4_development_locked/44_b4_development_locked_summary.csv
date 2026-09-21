@@ -1,0 +1,16 @@
+subset,endpoint,target_evaluable_n,events,rate,percent
+full,state_discordant,285,151,0.5298245614035088,52.98245614035088
+full,missed_wholebody_mixed_response,285,103,0.36140350877192984,36.140350877192986
+full,missed_new_lesion_signal,285,56,0.19649122807017544,19.649122807017545
+full,missed_non_target_progression_signal,285,32,0.11228070175438597,11.228070175438596
+full,hidden_wholebody_incident_or_progression,285,25,0.08771929824561403,8.771929824561402
+development,state_discordant,200,105,0.525,52.5
+development,missed_wholebody_mixed_response,200,63,0.315,31.5
+development,missed_new_lesion_signal,200,39,0.195,19.5
+development,missed_non_target_progression_signal,200,24,0.12,12.0
+development,hidden_wholebody_incident_or_progression,200,18,0.09,9.0
+locked_test,state_discordant,85,46,0.5411764705882353,54.11764705882353
+locked_test,missed_wholebody_mixed_response,85,40,0.47058823529411764,47.05882352941176
+locked_test,missed_new_lesion_signal,85,17,0.2,20.0
+locked_test,missed_non_target_progression_signal,85,8,0.09411764705882353,9.411764705882353
+locked_test,hidden_wholebody_incident_or_progression,85,7,0.08235294117647059,8.235294117647058

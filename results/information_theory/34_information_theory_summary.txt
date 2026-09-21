@@ -1,0 +1,42 @@
+Target-restricted vs whole-body state information audit
+========================================================================
+
+Interpretation guardrail:
+These metrics quantify information retained about the discrete whole-body monitoring-state representation after observing the target-lesion-restricted state. They do not quantify all clinical information contained in CT or RECIST assessment.
+
+[FULL]
+N = 285
+H_W_bits: 2.194015 (95% bootstrap CI 2.063664 to 2.285193)
+H_T_bits: 1.824256 (95% bootstrap CI 1.706688 to 1.911808)
+H_W_given_T_bits: 1.443808 (95% bootstrap CI 1.239951 to 1.550741)
+mutual_information_bits: 0.750207 (95% bootstrap CI 0.660738 to 0.913576)
+information_retention_ratio: 0.341934 (95% bootstrap CI 0.302676 to 0.417900)
+normalized_residual_wholebody_uncertainty: 0.658066 (95% bootstrap CI 0.582100 to 0.697324)
+NMI_geometric: 0.374989 (95% bootstrap CI 0.334253 to 0.456243)
+cohen_kappa_unweighted: 0.341952 (95% bootstrap CI 0.283822 to 0.402757)
+state_discordance_rate: 0.529825 (95% bootstrap CI 0.473684 to 0.585965)
+
+[DEVELOPMENT]
+N = 200
+H_W_bits: 2.192307 (95% bootstrap CI 2.032562 to 2.298448)
+H_T_bits: 1.850741 (95% bootstrap CI 1.720075 to 1.941779)
+H_W_given_T_bits: 1.410533 (95% bootstrap CI 1.164715 to 1.522667)
+mutual_information_bits: 0.781774 (95% bootstrap CI 0.685678 to 0.971280)
+information_retention_ratio: 0.356599 (95% bootstrap CI 0.315441 to 0.448697)
+normalized_residual_wholebody_uncertainty: 0.643401 (95% bootstrap CI 0.551303 to 0.684559)
+NMI_geometric: 0.388112 (95% bootstrap CI 0.344934 to 0.485218)
+cohen_kappa_unweighted: 0.345937 (95% bootstrap CI 0.274285 to 0.419125)
+state_discordance_rate: 0.525000 (95% bootstrap CI 0.455000 to 0.595000)
+
+[LOCKED_TEST]
+N = 85
+H_W_bits: 2.183865 (95% bootstrap CI 1.919087 to 2.330439)
+H_T_bits: 1.736415 (95% bootstrap CI 1.475343 to 1.905151)
+H_W_given_T_bits: 1.393870 (95% bootstrap CI 1.023592 to 1.552677)
+mutual_information_bits: 0.789995 (95% bootstrap CI 0.639789 to 1.072772)
+information_retention_ratio: 0.361742 (95% bootstrap CI 0.299984 to 0.501227)
+normalized_residual_wholebody_uncertainty: 0.638258 (95% bootstrap CI 0.498773 to 0.700016)
+NMI_geometric: 0.405681 (95% bootstrap CI 0.343866 to 0.553107)
+cohen_kappa_unweighted: 0.331395 (95% bootstrap CI 0.231966 to 0.439336)
+state_discordance_rate: 0.541176 (95% bootstrap CI 0.435294 to 0.647059)
+

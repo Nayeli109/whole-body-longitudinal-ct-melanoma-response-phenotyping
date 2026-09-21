@@ -1,0 +1,7 @@
+subset,endpoint,n_rows,original_evaluable_n,corrected_evaluable_n,class_changed_n,original_discordant_n,corrected_discordant_n,original_discordance_rate,corrected_discordance_rate,discordance_rate_difference,supported_bl_measurements_corrected,supported_fu_measurements_corrected,bl_clipped_to_zero,fu_clipped_to_zero
+full,with_new,298,285,285,7,170,166,0.5964912280701754,0.5824561403508772,-0.014035087719298178,482,337,0,0
+full,target_only,298,285,285,9,194,190,0.6807017543859649,0.6666666666666666,-0.01403508771929829,482,337,0,0
+development,with_new,208,200,200,3,123,121,0.615,0.605,-0.010000000000000009,323,232,0,0
+development,target_only,208,200,200,5,135,133,0.675,0.665,-0.010000000000000009,323,232,0,0
+locked_test,with_new,90,85,85,4,47,45,0.5529411764705883,0.5294117647058824,-0.02352941176470591,159,105,0,0
+locked_test,target_only,90,85,85,4,59,57,0.6941176470588235,0.6705882352941176,-0.02352941176470591,159,105,0,0

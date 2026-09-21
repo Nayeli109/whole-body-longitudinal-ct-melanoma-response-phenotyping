@@ -1,0 +1,7 @@
+target_monitoring_state,incident_new_lesion_state,matched_burden_progression_state,matched_burden_regression_state,mixed_regression_state,mixed_stable_state,stable_burden_state
+incident_new_lesion_state,0,0,0,0,0,0
+matched_burden_progression_state,30,19,0,0,1,2
+matched_burden_regression_state,5,4,34,43,2,1
+mixed_regression_state,1,1,0,35,1,0
+mixed_stable_state,0,0,0,1,0,0
+stable_burden_state,3,4,1,3,2,7

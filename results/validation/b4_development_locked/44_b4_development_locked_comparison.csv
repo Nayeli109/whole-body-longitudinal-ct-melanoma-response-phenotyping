@@ -1,0 +1,6 @@
+endpoint,development_events,development_n,development_percent,locked_events,locked_n,locked_percent,locked_minus_development_pp
+state_discordant,105,200,52.5,46,85,54.11764705882353,1.617647058823529
+missed_wholebody_mixed_response,63,200,31.5,40,85,47.05882352941176,15.558823529411761
+missed_new_lesion_signal,39,200,19.5,17,85,20.0,0.5
+missed_non_target_progression_signal,24,200,12.0,8,85,9.411764705882353,-2.5882352941176467
+hidden_wholebody_incident_or_progression,18,200,9.0,7,85,8.235294117647058,-0.764705882352942

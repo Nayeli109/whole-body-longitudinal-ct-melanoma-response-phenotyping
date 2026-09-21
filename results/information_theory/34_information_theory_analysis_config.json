@@ -1,0 +1,30 @@
+{
+  "master_file": "results/validation/locked_holdout/26_target_discordance_with_locked_split.csv",
+  "primary_population": "patients with has_target_lesions == True",
+  "n_full": 285,
+  "n_development": 200,
+  "n_locked_test": 85,
+  "target_variable": "target_monitoring_state",
+  "wholebody_reference_variable": "wholebody_monitoring_state",
+  "state_alphabet": [
+    "incident_new_lesion_state",
+    "matched_burden_progression_state",
+    "matched_burden_regression_state",
+    "mixed_regression_state",
+    "mixed_stable_state",
+    "stable_burden_state"
+  ],
+  "bootstrap_unit": "patient",
+  "bootstrap_resamples": 5000,
+  "entropy_log_base": 2,
+  "information_retention_definition": "I(T;W) / H(W)",
+  "residual_uncertainty_definition": "H(W|T) / H(W)",
+  "nmi_definition": "I(T;W) / sqrt(H(T) * H(W))",
+  "kappa": "Cohen unweighted kappa over union of nominal state labels",
+  "interpretation_guardrail": "Information-theoretic quantities describe retention of the discrete whole-body monitoring-state representation under the target-restricted representation. They do not quantify total clinical information loss.",
+  "bootstrap_seeds": {
+    "full": 2026,
+    "development": 2027,
+    "locked_test": 2028
+  }
+}

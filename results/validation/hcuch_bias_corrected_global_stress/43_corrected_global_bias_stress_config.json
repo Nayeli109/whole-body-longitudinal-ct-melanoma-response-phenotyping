@@ -1,0 +1,21 @@
+{
+  "analysis": "Corrected HCUCH global additive-bias stress test",
+  "hcuch_error_definition": "automated_minus_reference",
+  "point_mean_bias_mm": 2.67760799677764,
+  "bland_altman_loa_low_mm": -14.266303178482133,
+  "bland_altman_loa_high_mm": 19.62151917203741,
+  "bootstrap_bias_replicates": 5000,
+  "primary_correction": "max(mask_axial_diameter_mm - bias_mm, 0)",
+  "fixed_target_selection": true,
+  "selection_guardrail": "Lesion identities selected by the original RECIST-like comparator are held fixed. Bias correction does not trigger target re-selection.",
+  "corrected_sources": [
+    "mask_axial_diameter"
+  ],
+  "uncorrected_sources": [
+    "volume_equivalent_fallback_after_mask",
+    "zero_newlyappearing_baseline",
+    "zero_disappearing_followup"
+  ],
+  "bootstrap_interpretation": "Corrected patient-cluster bootstrap uncertainty in the estimated mean HCUCH additive bias is propagated through the internal fixed-selection comparator.",
+  "loa_guardrail": "Bland-Altman LoA scenarios are deterministic correlated-error stress tests only; they are not confidence intervals for mean bias."
+}

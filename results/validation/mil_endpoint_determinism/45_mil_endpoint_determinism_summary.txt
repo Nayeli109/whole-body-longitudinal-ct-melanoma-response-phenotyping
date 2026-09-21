@@ -1,0 +1,20 @@
+====================================================================================================
+MIL endpoint determinism / circularity audit
+====================================================================================================
+Patients: 298
+
+mixed_presence_rule: exact=298/298, mismatch=0, accuracy=1.000000, balanced_accuracy=1.000000, binary_score_AUROC=1.000000, sensitivity=1.000000, specificity=1.000000
+incident_new_only_rule: exact=253/298, mismatch=45, accuracy=0.848993, balanced_accuracy=0.777228, binary_score_AUROC=0.777228, sensitivity=0.554455, specificity=1.000000
+incident_feature_rule: exact=294/298, mismatch=4, accuracy=0.986577, balanced_accuracy=0.989848, binary_score_AUROC=0.989848, sensitivity=1.000000, specificity=0.979695
+
+Incident/progression positive decomposition:
+positive patients: 101
+with newly appearing lesion: 56/101 (55.446%)
+without newly appearing lesion: 45/101 (44.554%)
+
+NOTE: mixed_presence_rule uses only the followup_present feature supplied to the MIL.
+NOTE: incident_feature_rule is a feature-only heuristic, not assumed to reproduce the defining topology-based rule exactly.
+
+Saved: results/validation/mil_endpoint_determinism/45_mil_endpoint_determinism_patient_level.csv
+Saved: results/validation/mil_endpoint_determinism/45_mil_endpoint_determinism_metrics.csv
+====================================================================================================
